@@ -366,7 +366,7 @@
   <div class="wrap">
     <div class="header">
       <div class="title-area">
-        <h1>🍱 가운고</h1>
+        <h1>가운고</h1>
         <p id="weekLabel">불러오는 중…</p>
       </div>
       <div class="header-actions">
@@ -384,7 +384,7 @@
     <div class="grid">
       <section class="card">
         <div class="card-head">
-          <h2>🍱 급식 &amp; 사진</h2>
+          <h2>급식 &amp; 사진</h2>
           <div style="display:flex;align-items:center;gap:5px;">
             <button class="toggle-btn" id="toggleAllergy">알레르기 숨김</button>
             <span class="chip" id="calBadge" style="display:none;"></span>
@@ -397,7 +397,7 @@
       <section class="card">
         <div class="card-head">
           <div style="display:flex;align-items:center;gap:8px;">
-            <h2>📚 시간표</h2>
+            <h2>시간표</h2>
             <div style="display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:700;color:var(--muted);">
               <span>1학년</span>
               <select id="classSelect" class="class-select" aria-label="반 선택">
@@ -592,7 +592,7 @@
       mealList.innerHTML = "";
 
       if (!day) {
-        photoBox.innerHTML = `<div class="photo-empty"><span class="emo">🗓️</span>선택한 날 자료가 없어요.</div>`;
+        photoBox.innerHTML = `<div class="photo-empty">선택한 날 자료가 없어요.</div>`;
         calBadge.style.display = "none";
         return;
       }
@@ -612,12 +612,12 @@
         img.loading = "lazy";
         img.onclick = () => openPhoto(meal.photo);
         img.onerror = () => {
-          photoBox.innerHTML = `<div class="photo-empty"><span class="emo">📷</span>사진을 불러오지 못했어요.</div>`;
+          photoBox.innerHTML = `<div class="photo-empty">사진을 불러오지 못했어요.</div>`;
         };
         photoBox.appendChild(img);
       } else {
         const isFuture = day.date > todayIso();
-        photoBox.innerHTML = `<div class="photo-empty"><span class="emo">📷</span>${
+        photoBox.innerHTML = `<div class="photo-empty">${
           isFuture ? "아직 급식 사진이 없어요.<br/>당일 오전에 올라오면 보여드릴게요."
                    : "이 날은 급식 사진이 없어요."
         }</div>`;
@@ -677,7 +677,7 @@
           lunchEl.className = "tt-row lunch" + (lunchNow ? " now" : lunchNext ? " next" : "");
           const lBadge = lunchNow ? `<span class="tt-badge live"><span class="b-dot"></span>지금</span>`
             : lunchNext ? `<span class="tt-badge up">다음</span>` : "";
-          lunchEl.innerHTML = `<span class="tt-per">점심</span><span class="tt-subj">점심시간 🍽️</span>${lBadge}<span class="tt-time">13:00~14:00</span>`;
+          lunchEl.innerHTML = `<span class="tt-per">점심</span><span class="tt-subj">점심시간</span>${lBadge}<span class="tt-time">13:00~14:00</span>`;
           ttList.appendChild(lunchEl);
         }
         const times = PERIOD_TIMES[item.period] || ["", ""];
@@ -705,7 +705,7 @@
       let msg = "";
       let ended = false;
       if (now < toMin("09:10")) msg = "곧 1교시 시작";
-      else if (now >= 13 * 60 && now < 14 * 60) msg = "지금은 점심시간 🍱";
+      else if (now >= 13 * 60 && now < 14 * 60) msg = "지금은 점심시간";
       else {
         for (const [p, t] of Object.entries(PERIOD_TIMES)) {
           if (now >= toMin(t[0]) && now < toMin(t[1])) {
@@ -723,7 +723,7 @@
             const nextIt = items.find((x) => PERIOD_TIMES[x.period] && now < toMin(PERIOD_TIMES[x.period][0]));
             msg = nextIt && nextIt.period < 5
               ? `쉬는 시간 · 곧 ${nextIt.period}교시 ${nextIt.subject}`
-              : "쉬는 시간 · 곧 점심시간 🍱";
+              : "쉬는 시간 · 곧 점심시간";
           } else {
             const nextIt = items.find((x) => PERIOD_TIMES[x.period] && now < toMin(PERIOD_TIMES[x.period][0]));
             if (nextIt) msg = `쉬는 시간 · 곧 ${nextIt.period}교시 ${nextIt.subject}`;
