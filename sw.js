@@ -3,7 +3,7 @@
    - data/school_data.json 은 네트워크 우선(실패하면 캐시) → 항상 최신에 가깝게.
    - 급식 사진은 캐시 우선(날짜별 고정 파일) + 백그라운드 갱신.
 */
-const VERSION = "v1";
+const VERSION = "v2";
 const SHELL_CACHE = `gaun-shell-${VERSION}`;
 const DATA_CACHE = `gaun-data-${VERSION}`;
 const PHOTO_CACHE = `gaun-photo-${VERSION}`;

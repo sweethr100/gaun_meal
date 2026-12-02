@@ -396,7 +396,7 @@
     }
     function prettyRange(startIso) {
       const a = parseIso(startIso), b = parseIso(addDays(startIso, 4));
-      return `${a.getUTCMonth() + 1}.${a.getUTCDate()} ~ ${b.getUTCMonth() + 1}.${b.getUTCDate()}`;
+      return `${a.getUTCMonth() + 1}월 ${a.getUTCDate()}일 ~ ${b.getUTCMonth() + 1}월 ${b.getUTCDate()}일`;
     }
 
     // ---------- 데이터
@@ -434,6 +434,10 @@
 
     function pickWeek() {
       const t = todayIso();
+      const wd = parseIso(t).getUTCDay(); // 0=일, 6=토
+      // 주말에는 다음 주 월요일을 먼저 보여준다
+      const preferred = wd === 0 || wd === 6 ? addDays(mondayOf(t), 7) : mondayOf(t);
+      if (weeks()[preferred]) return preferred;
       if (weeks()[db.current_week]) return db.current_week;
       if (weeks()[mondayOf(t)]) return mondayOf(t);
       const keys = Object.keys(weeks()).sort();
@@ -449,7 +453,6 @@
       document.getElementById("weekLabel").textContent = weekKey
         ? `${weekKey.slice(0, 4)}년 ${prettyRange(weekKey)}`
         : "자료를 준비 중…";
-
       const anchor = weekKey || today;
       document.getElementById("prevWeek").disabled = !weeks()[addDays(anchor, -7)];
       document.getElementById("nextWeek").disabled = !weeks()[addDays(anchor, 7)];
