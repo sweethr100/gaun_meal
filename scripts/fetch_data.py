@@ -142,12 +142,22 @@ def fetch_timetable_day(d: date) -> list[dict]:
             periods[period] = subject
     items = [{"period": p, "subject": s} for p, s in sorted(periods.items())]
 
-    # 5행에서 잘린 경우(6·7교시)만 예비 시간표로 보충
-    if len(items) == 5:
+    # 5행에서 잘린 경우(6·7교시)만 예비 시간표로 보충한다.
+    # 같은 과목이 이미 그 날 들어 있으면 넣지 않는다(5교시·6교시 중복 방지).
+    # 수능일·휴업일처럼 수업이 아닌 날에는 보충하지 않는다.
+    holiday = any(
+        re.search(r"휴업|시험일|개교기념|재량|방학|행사일", subject)
+        for subject in periods.values()
+    )
+    if len(items) == 5 and not holiday:
         base = FALLBACK_TIMETABLE.get(d.weekday(), [])
-        for idx, subject in enumerate(base, start=1):
-            if idx not in periods:
-                items.append({"period": idx, "subject": subject})
+        present = {subject for subject in periods.values()}
+        for idx in range(6, len(base) + 1):
+            subject = base[idx - 1]
+            if idx in periods or subject in present:
+                continue
+            items.append({"period": idx, "subject": subject})
+            present.add(subject)
         items.sort(key=lambda x: x["period"])
     return items
 
@@ -368,6 +378,7 @@ def main() -> int:
     ap.add_argument("--bootstrap", action="store_true", help="처음 만들 때 넓게(6주 전~2주 후)")
     ap.add_argument("--photo-back", type=int, default=2, help="사진을 확인할 과거 일수")
     ap.add_argument("--photo-ahead", type=int, default=6, help="사진을 확인할 미래 일수")
+    ap.add_argument("--force", action="store_true", help="지난 주까지 모두 다시 받기(기존 JSON 무시)")
     args = ap.parse_args()
 
     today = parse_ymd(args.date) if args.date else today_kst()
@@ -416,7 +427,7 @@ def main() -> int:
     for offset in range(-back, ahead + 1):
         m = current_monday + timedelta(weeks=offset)
         key = m.strftime("%Y-%m-%d")
-        if offset < 0 and key in prev_weeks:
+        if offset < 0 and key in prev_weeks and not args.force:
             continue  # 지난 주는 다시 부르지 않는다
         print(f"- {key} 주 수집")
         weeks[key] = build_week(m, photo_cache)
