@@ -513,7 +513,7 @@
     }
     function setNet(online) {
       const el = document.getElementById("netState");
-      el.textContent = online ? "" : "오프라인 · 저장된 자료";
+      if (el) el.textContent = online ? "" : "오프라인 · 저장된 자료";
     }
 
     function weeks() { return (db && db.weeks) || {}; }
@@ -773,13 +773,6 @@
     }
     document.getElementById("photoModal").onclick = () => {
       document.getElementById("photoModal").classList.remove("open");
-    };
-    document.getElementById("refreshBtn").onclick = async (e) => {
-      e.target.disabled = true;
-      await loadData();
-      if (!weekKey) weekKey = pickWeek();
-      render();
-      e.target.disabled = false;
     };
 
     // ---------- PWA 설치
