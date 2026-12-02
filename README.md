@@ -43,6 +43,11 @@ python3 -m http.server 8000                 # http://localhost:8000
 - `NTFY_TOPIC` — ntfy.sh 토픽 이름
 - `DISCORD_WEBHOOK_URL` — 디스코드 웹훅 주소
 
+## 자동 갱신 워크플로 설치 (처음 한 번)
+
+`.github/workflows/update-lunch.yml` 은 저장소에 이미 들어 있고, GitHub Actions가 그대로 실행합니다.
+(설치 권한이 제한된 도구로 푸시하는 경우를 위해 같은 내용을 `scripts/update-lunch.workflow.yml` 에도 두었습니다.)
+
 ## 수동 갱신
 
 Actions 탭 → `급식·시간표 데이터 갱신` → *Run workflow*.
