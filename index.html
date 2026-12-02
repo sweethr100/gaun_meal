@@ -96,10 +96,15 @@
       font-size: 14px;
       font-weight: 700;
       color: var(--text);
-      background: var(--card);
+      background-color: var(--card);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%237a7a74' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 9px center;
+      appearance: none;
+      -webkit-appearance: none;
       border: 1px solid var(--border);
       border-radius: 999px;
-      padding: 5px 11px;
+      padding: 5px 25px 5px 12px;
       cursor: pointer;
       outline: none;
       vertical-align: middle;
@@ -307,6 +312,7 @@
       width: 7px; height: 7px; border-radius: 50%; background: var(--dot);
       animation: pulse 1.6s ease-in-out infinite; flex-shrink: 0;
     }
+    .now-strip.ended .pulse { animation: none; opacity: .7; }
     @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
 
     footer {
@@ -693,6 +699,7 @@
       if (!day || day.date !== todayIso()) { strip.classList.remove("on"); return; }
       const now = nowMinutes();
       let msg = "";
+      let ended = false;
       if (now < toMin("09:10")) msg = "곧 1교시 시작";
       else if (now >= 13 * 60 && now < 14 * 60) msg = "지금은 점심시간 🍱";
       else {
@@ -708,6 +715,7 @@
           const lastEnd = items.length ? (PERIOD_TIMES[items[items.length - 1].period] || ["", "16:00"])[1] : "16:00";
           if (now >= toMin(lastEnd)) {
             msg = "오늘 수업 끝났어요";
+            ended = true;
           } else if (now < toMin("13:00")) {
             const nextIt = items.find((x) => PERIOD_TIMES[x.period] && now < toMin(PERIOD_TIMES[x.period][0]));
             msg = nextIt && nextIt.period < 5
@@ -719,6 +727,7 @@
           }
         }
       }
+      strip.classList.toggle("ended", ended);
       if (msg) { text.textContent = msg; strip.classList.add("on"); }
       else strip.classList.remove("on");
     }
