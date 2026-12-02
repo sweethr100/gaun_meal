@@ -629,7 +629,7 @@
       }
       meal.items.forEach((raw) => {
         const m = raw.match(/^(.*?)\s*\(([0-9.]+)\)\s*$/);
-        const name = (m ? m[1] : raw).trim();
+        const name = (m ? m[1] : raw).trim().replace(/[@+]+$/g, "").trim();
         const code = m ? m[2] : "";
         const li = document.createElement("li");
         li.className = "meal-item";
