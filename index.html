@@ -379,7 +379,6 @@
     </div>
 
     <div class="day-tabs" id="dayTabs"></div>
-    <div class="now-strip" id="nowStrip"><span class="pulse"></span><span id="nowText"></span></div>
 
     <div class="grid">
       <section class="card">
@@ -698,41 +697,7 @@
     }
 
     function renderNowStrip(day) {
-      const strip = document.getElementById("nowStrip");
-      const text = document.getElementById("nowText");
-      if (!day || day.date !== todayIso()) { strip.classList.remove("on"); return; }
-      const now = nowMinutes();
-      let msg = "";
-      let ended = false;
-      if (now < toMin("09:10")) msg = "곧 1교시 시작";
-      else if (now >= 13 * 60 && now < 14 * 60) msg = "지금은 점심시간";
-      else {
-        for (const [p, t] of Object.entries(PERIOD_TIMES)) {
-          if (now >= toMin(t[0]) && now < toMin(t[1])) {
-            const item = getTimetable(day).find((x) => String(x.period) === p);
-            msg = `${p}교시 ${item ? item.subject : ""} 진행 중 · ${t[1]}까지`;
-            break;
-          }
-        }
-        if (!msg) {
-          const items = getTimetable(day);
-          const lastEnd = items.length ? (PERIOD_TIMES[items[items.length - 1].period] || ["", "16:00"])[1] : "16:00";
-          if (now >= toMin(lastEnd)) {
-            msg = "";
-          } else if (now < toMin("13:00")) {
-            const nextIt = items.find((x) => PERIOD_TIMES[x.period] && now < toMin(PERIOD_TIMES[x.period][0]));
-            msg = nextIt && nextIt.period < 5
-              ? `쉬는 시간 · 곧 ${nextIt.period}교시 ${nextIt.subject}`
-              : "쉬는 시간 · 곧 점심시간";
-          } else {
-            const nextIt = items.find((x) => PERIOD_TIMES[x.period] && now < toMin(PERIOD_TIMES[x.period][0]));
-            if (nextIt) msg = `쉬는 시간 · 곧 ${nextIt.period}교시 ${nextIt.subject}`;
-          }
-        }
-      }
-      strip.classList.toggle("ended", ended);
-      if (msg) { text.textContent = msg; strip.classList.add("on"); }
-      else strip.classList.remove("on");
+      // 상단 상태 배너 제거됨
     }
 
     function renderUpdated() {
