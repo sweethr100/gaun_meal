@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>가운고 1-3 급식·시간표</title>
-  <meta name="description" content="가운고등학교 1학년 3반 급식 메뉴·사진과 시간표를 한 화면에서." />
+  <title>가운고 1학년 급식·시간표</title>
+  <meta name="description" content="가운고등학교 1학년 급식 메뉴·사진과 시간표를 한 화면에서." />
   <meta name="theme-color" content="#ff9c4a" />
   <link rel="manifest" href="manifest.json" />
   <link rel="icon" href="icons/favicon-32.png" sizes="32x32" />
@@ -85,6 +85,21 @@
       padding: 4px;
       flex-shrink: 0;
     }
+    .class-select {
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--card-sub);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 3px 8px;
+      cursor: pointer;
+      outline: none;
+      vertical-align: middle;
+      transition: border-color .15s ease;
+    }
+    .class-select:focus { border-color: var(--accent); }
     .week-btn {
       border: 0;
       background: transparent;
@@ -298,7 +313,22 @@
   <div class="wrap">
     <div class="header">
       <div class="title-area">
-        <h1>🍱 가운고 1학년 3반</h1>
+        <h1 style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          <span>🍱 가운고 1학년</span>
+          <select id="classSelect" class="class-select" aria-label="반 선택">
+            <option value="1">1반</option>
+            <option value="2">2반</option>
+            <option value="3" selected>3반</option>
+            <option value="4">4반</option>
+            <option value="5">5반</option>
+            <option value="6">6반</option>
+            <option value="7">7반</option>
+            <option value="8">8반</option>
+            <option value="9">9반</option>
+            <option value="10">10반</option>
+            <option value="11">11반</option>
+          </select>
+        </h1>
         <p id="weekLabel">불러오는 중…</p>
       </div>
       <div class="week-nav">
@@ -366,6 +396,20 @@
     let selectedDate = null;
     let showAllergy = false;
     let lastSyncAt = null;
+    let currentClass = (function() {
+      try { return localStorage.getItem("gaun-class") || "3"; } catch (e) { return "3"; }
+    })();
+
+    function getTimetable(day) {
+      if (!day) return [];
+      if (day.timetables && day.timetables[currentClass]) {
+        return day.timetables[currentClass];
+      }
+      if (currentClass === "3" && day.timetable) {
+        return day.timetable;
+      }
+      return (day.timetables ? [] : day.timetable) || [];
+    }
 
     // ---------- 날짜 유틸 (KST 고정)
     // 날짜는 모두 UTC 자정 기준으로 다뤄 시간대 영향을 받지 않게 한다.
@@ -548,7 +592,7 @@
       ttList.innerHTML = "";
       if (!day) { ttCount.textContent = ""; ttList.innerHTML = `<div class="empty-msg">시간표가 없어요.</div>`; return; }
 
-      const items = day.timetable || [];
+      const items = getTimetable(day);
       ttCount.textContent = items.length ? `${items.length}교시` : "일정 없음";
       if (day.estimated) {
         ttCount.textContent = `${items.length}교시 · 예상`;
@@ -594,7 +638,7 @@
       else {
         for (const [p, t] of Object.entries(PERIOD_TIMES)) {
           if (now >= toMin(t[0]) && now < toMin(t[1])) {
-            const item = (day.timetable || []).find((x) => String(x.period) === p);
+            const item = getTimetable(day).find((x) => String(x.period) === p);
             msg = `${p}교시 ${item ? item.subject : ""} 진행 중 · ${t[1]}까지`;
             break;
           }
@@ -641,6 +685,21 @@
       e.target.textContent = showAllergy ? "알레르기 표시" : "알레르기 숨김";
       render();
     };
+
+    const classSelect = document.getElementById("classSelect");
+    if (classSelect) {
+      classSelect.value = currentClass;
+      classSelect.onchange = (e) => {
+        currentClass = e.target.value;
+        try { localStorage.setItem("gaun-class", currentClass); } catch (err) {}
+        document.title = `가운고 1-${currentClass} 급식·시간표`;
+        const week = weekKey ? weeks()[weekKey] : null;
+        const days = week ? week.days : [];
+        const day = days.find((d) => d.date === selectedDate) || days[0];
+        renderTimetable(day);
+        renderNowStrip(day);
+      };
+    }
     document.getElementById("photoModal").onclick = () => {
       document.getElementById("photoModal").classList.remove("open");
     };

@@ -1,7 +1,21 @@
 {
  "school": "가운고등학교",
- "grade_class": "1학년 3반",
- "generated_at": "2026-12-02T22:10:20+09:00",
+ "grade_class": "1학년",
+ "classes": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11"
+ ],
+ "default_class": "3",
+ "generated_at": "2026-12-02T22:16:28+09:00",
  "today": "2026-12-02",
  "current_week": "2026-11-30",
  "week_starts": [
@@ -15,7 +29,7 @@
   "2026-12-07",
   "2026-12-14"
  ],
- "photo_days": 3,
+ "photo_days": 30,
  "weeks": {
   "2026-10-19": {
    "week_start": "2026-10-19",
@@ -65,8 +79,8 @@
        "황치즈쿠키@ (1.2.4.5.6)"
       ],
       "cal": "743.1 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-10-19.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_3e5c1757-c591-447f-ac24-fce5254776531792388509785.jpg"
      }
     },
     {
@@ -117,8 +131,8 @@
        "아프로텐핏젤@"
       ],
       "cal": "577.3 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-10-20.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_bfbd120f-c7bb-434c-83bd-bef994989d461792465071373.jpg"
      }
     },
     {
@@ -164,8 +178,8 @@
        "오렌지(40)+"
       ],
       "cal": "555.4 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-10-21.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_4ed8b044-064b-40d6-9da1-5471d91bb3801792551643531.jpg"
      }
     },
     {
@@ -214,8 +228,8 @@
        "클룹음료(택1)@"
       ],
       "cal": "484.9 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-10-22.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_4b9ce0ff-f3fc-4821-ae29-0a3522adf2b81792644649953.jpg"
      }
     },
     {
@@ -258,8 +272,8 @@
        "모듬피클@"
       ],
       "cal": "340.5 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-10-23.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_07090e74-293b-4427-8b17-17f337d23de21792733489448.jpg"
      }
     }
    ]
@@ -307,8 +321,8 @@
        "에그타르트+ (1.2.5.6)"
       ],
       "cal": "773.8 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-10-26.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_96b34f97-9276-4342-9c27-8df0be387a251792990946965.jpg"
      }
     },
     {
@@ -358,8 +372,8 @@
        "생과일(골드파인애플)@"
       ],
       "cal": "586.3 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-10-27.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_caae7697-33df-4559-8051-857ea01ad2bb1793076958314.jpg"
      }
     },
     {
@@ -405,8 +419,8 @@
        "랜덤두유(미숫/검은콩)@ (5)"
       ],
       "cal": "682.4 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-10-28.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_0b7d7d4d-1530-4a4c-9a1a-5c015061e15c1793226756108.jpg"
      }
     },
     {
@@ -455,8 +469,8 @@
        "골라먹는음료@(나랑드)"
       ],
       "cal": "825.6 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-10-29.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_25ac309c-bd11-4178-b5ad-57228ad3f0641793260540230.jpg"
      }
     },
     {
@@ -498,8 +512,8 @@
        "조각메론@"
       ],
       "cal": "686.0 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-10-30.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_0b0a9c86-a3fb-4201-a7e0-8dc3813765081793597422380.jpg"
      }
     }
    ]
@@ -551,8 +565,8 @@
        "(선택)요거꿀떡&딸기찰떡@"
       ],
       "cal": "775.2 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-11-02.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_1e138dbb-7c25-47f3-b368-f7898abb0b841793597431777.jpg"
      }
     },
     {
@@ -603,8 +617,8 @@
        "쿠키약과@ (1.5.6)"
       ],
       "cal": "815.6 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-11-03.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_70c3fd63-d867-4359-91f6-da892481c17c1793675750150.jpg"
      }
     },
     {
@@ -650,8 +664,8 @@
        "제주랑과즙주스@ (13)"
       ],
       "cal": "600.4 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-11-04.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_b45c7009-cf27-477d-be79-81ae1025cb1d1793762134170.jpg"
      }
     },
     {
@@ -702,8 +716,8 @@
        "골라먹는두유(오트몬드)@ (5)"
       ],
       "cal": "892.5 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-11-05.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_9d8db95e-d138-4ad0-80e7-a6b7b9b61d501793848561286.jpg"
      }
     },
     {
@@ -745,8 +759,8 @@
        "오렌지(40)+"
       ],
       "cal": "840.4 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-11-06.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_ed83b2ed-8cee-4e02-b9d3-f5d3dd8ecea51793935126202.jpg"
      }
     }
    ]
@@ -799,8 +813,8 @@
        "쌈채&쌈장+ (5.6.13)"
       ],
       "cal": "869.4 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-11-09.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_41f45bcb-d703-46e7-905a-dca5491345f61794196392477.jpg"
      }
     },
     {
@@ -850,8 +864,8 @@
        "피크닉+ (13)"
       ],
       "cal": "733.6 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-11-10.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_9fdae666-e885-42e3-969b-abaeac2c0fd51794351624827.jpg"
      }
     },
     {
@@ -897,8 +911,8 @@
        "미니스낵(선택)@ (1.6)"
       ],
       "cal": "1009.5 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-11-11.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_eff8e315-176b-4f1e-9ea9-bbceee2b99b31794379840960.jpg"
      }
     },
     {
@@ -948,8 +962,8 @@
        "귤+"
       ],
       "cal": "770.9 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-11-12.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_4a9d7105-d53a-4a2c-813f-dedfcff9baf91794459744925.jpg"
      }
     },
     {
@@ -991,8 +1005,8 @@
        "음료(올바른)@ (2)"
       ],
       "cal": "752.0 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-11-13.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_3f711bb6-5262-4810-8ac7-dcdc07e5a2dc1794547049338.jpg"
      }
     }
    ]
@@ -1044,8 +1058,8 @@
        "수제찰보루빵@ (1.2.5.6)"
       ],
       "cal": "823.9 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-11-16.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_4caf6861-75c3-4b54-83a1-b7992d2bb8a71794805246652.jpg"
      }
     },
     {
@@ -1095,8 +1109,8 @@
        "빼레레OO@ (1.2)"
       ],
       "cal": "816.9 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-11-17.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_b4d1c3ed-fbf9-4ac4-b5fa-581447757bd61794891967805.jpg"
      }
     },
     {
@@ -1237,8 +1251,8 @@
        "조미김+"
       ],
       "cal": "773.8 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-11-23.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_42696b06-43be-4aa9-8dd6-c1614b8b9aa61795414283181.jpg"
      }
     },
     {
@@ -1288,8 +1302,8 @@
        "저당젤리(택1)@"
       ],
       "cal": "807.8 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-11-24.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_942265c1-f201-4435-ac97-e9ababf413651795496116180.jpg"
      }
     },
     {
@@ -1336,8 +1350,8 @@
        "꿀호두@ (14)"
       ],
       "cal": "993.3 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-11-25.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_f8cebcc2-4e73-433a-8a03-43e85f2dd2821795590604496.jpg"
      }
     },
     {
@@ -1388,8 +1402,8 @@
        "시리얼요거트+ (2.5.6.11.13)"
       ],
       "cal": "800.1 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-11-26.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_c25c08e4-1010-4f6a-a87c-4ea0d5af2de71795669626037.jpg"
      }
     },
     {
@@ -1435,8 +1449,8 @@
        "알배기*로메인*쌈장@ (5.6.13)"
       ],
       "cal": "575.7 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-11-27.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_bd7e2095-134e-4666-b521-514ab53ba1f51795757039400.jpg"
      }
     }
    ]
@@ -1476,6 +1490,254 @@
        "subject": "한국사2"
       }
      ],
+     "timetables": {
+      "1": [
+       {
+        "period": 1,
+        "subject": "한문"
+       },
+       {
+        "period": 2,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 3,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 4,
+        "subject": "미술"
+       },
+       {
+        "period": 5,
+        "subject": "공통수학2"
+       }
+      ],
+      "2": [
+       {
+        "period": 1,
+        "subject": "한국사2"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "한문"
+       },
+       {
+        "period": 4,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 5,
+        "subject": "공통국어2"
+       }
+      ],
+      "3": [
+       {
+        "period": 1,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 2,
+        "subject": "미술"
+       },
+       {
+        "period": 3,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 5,
+        "subject": "체육2"
+       },
+       {
+        "period": 6,
+        "subject": "한국사2"
+       }
+      ],
+      "4": [
+       {
+        "period": 1,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 2,
+        "subject": "체육2"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "미술"
+       },
+       {
+        "period": 5,
+        "subject": "공통수학2"
+       }
+      ],
+      "5": [
+       {
+        "period": 1,
+        "subject": "과학탐구실험2"
+       },
+       {
+        "period": 2,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "한문"
+       },
+       {
+        "period": 5,
+        "subject": "한국사2"
+       }
+      ],
+      "6": [
+       {
+        "period": 1,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 4,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 5,
+        "subject": "음악"
+       }
+      ],
+      "7": [
+       {
+        "period": 1,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 4,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 5,
+        "subject": "진로활동"
+       }
+      ],
+      "8": [
+       {
+        "period": 1,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 2,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 3,
+        "subject": "음악"
+       },
+       {
+        "period": 4,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 5,
+        "subject": "공통수학2"
+       }
+      ],
+      "9": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 3,
+        "subject": "한국사2"
+       },
+       {
+        "period": 4,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 5,
+        "subject": "공통국어2"
+       }
+      ],
+      "10": [
+       {
+        "period": 1,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 5,
+        "subject": "소프트웨어와 생활"
+       }
+      ],
+      "11": [
+       {
+        "period": 1,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 2,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "한국사2"
+       },
+       {
+        "period": 5,
+        "subject": "체육2"
+       }
+      ]
+     },
      "estimated": false,
      "meal": {
       "items": [
@@ -1527,6 +1789,258 @@
        "subject": "미술"
       }
      ],
+     "timetables": {
+      "1": [
+       {
+        "period": 1,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 2,
+        "subject": "한문"
+       },
+       {
+        "period": 3,
+        "subject": "체육2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 5,
+        "subject": "한국사2"
+       }
+      ],
+      "2": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "과학탐구실험2"
+       },
+       {
+        "period": 4,
+        "subject": "한문"
+       },
+       {
+        "period": 5,
+        "subject": "공통영어2"
+       }
+      ],
+      "3": [
+       {
+        "period": 1,
+        "subject": "과학탐구실험2"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 4,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 5,
+        "subject": "한문"
+       },
+       {
+        "period": 6,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 7,
+        "subject": "미술"
+       }
+      ],
+      "4": [
+       {
+        "period": 1,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 2,
+        "subject": "체육2"
+       },
+       {
+        "period": 3,
+        "subject": "진로활동"
+       },
+       {
+        "period": 4,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 5,
+        "subject": "과학탐구실험2"
+       }
+      ],
+      "5": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "한국사2"
+       },
+       {
+        "period": 5,
+        "subject": "통합과학2"
+       }
+      ],
+      "6": [
+       {
+        "period": 1,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 2,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 5,
+        "subject": "공통국어2"
+       }
+      ],
+      "7": [
+       {
+        "period": 1,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "음악"
+       },
+       {
+        "period": 4,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 5,
+        "subject": "공통수학2"
+       }
+      ],
+      "8": [
+       {
+        "period": 1,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 2,
+        "subject": "음악"
+       },
+       {
+        "period": 3,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 4,
+        "subject": "한국사2"
+       },
+       {
+        "period": 5,
+        "subject": "공통국어2"
+       }
+      ],
+      "9": [
+       {
+        "period": 1,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 2,
+        "subject": "한국사2"
+       },
+       {
+        "period": 3,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 4,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 5,
+        "subject": "음악"
+       }
+      ],
+      "10": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "체육2"
+       },
+       {
+        "period": 4,
+        "subject": "진로활동"
+       },
+       {
+        "period": 5,
+        "subject": "통합과학2"
+       }
+      ],
+      "11": [
+       {
+        "period": 1,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 2,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 5,
+        "subject": "공통수학2"
+       }
+      ]
+     },
      "estimated": false,
      "meal": {
       "items": [
@@ -1575,6 +2089,254 @@
        "subject": "통합과학2"
       }
      ],
+     "timetables": {
+      "1": [
+       {
+        "period": 1,
+        "subject": "진로활동"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 4,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 5,
+        "subject": "미술"
+       }
+      ],
+      "2": [
+       {
+        "period": 1,
+        "subject": "한국사2"
+       },
+       {
+        "period": 2,
+        "subject": "미술"
+       },
+       {
+        "period": 3,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 4,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 5,
+        "subject": "진로활동"
+       }
+      ],
+      "3": [
+       {
+        "period": 1,
+        "subject": "한문"
+       },
+       {
+        "period": 2,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 3,
+        "subject": "한국사2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 5,
+        "subject": "미술"
+       },
+       {
+        "period": 6,
+        "subject": "통합과학2"
+       }
+      ],
+      "4": [
+       {
+        "period": 1,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 2,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 3,
+        "subject": "한문"
+       },
+       {
+        "period": 4,
+        "subject": "한국사2"
+       },
+       {
+        "period": 5,
+        "subject": "공통영어2"
+       }
+      ],
+      "5": [
+       {
+        "period": 1,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 2,
+        "subject": "체육2"
+       },
+       {
+        "period": 3,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 5,
+        "subject": "한문"
+       }
+      ],
+      "6": [
+       {
+        "period": 1,
+        "subject": "한국사2"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 5,
+        "subject": "과학탐구실험2"
+       }
+      ],
+      "7": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "음악"
+       },
+       {
+        "period": 3,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 4,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 5,
+        "subject": "한국사2"
+       }
+      ],
+      "8": [
+       {
+        "period": 1,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 2,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 5,
+        "subject": "공통영어2"
+       }
+      ],
+      "9": [
+       {
+        "period": 1,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 2,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 3,
+        "subject": "음악"
+       },
+       {
+        "period": 4,
+        "subject": "진로활동"
+       },
+       {
+        "period": 5,
+        "subject": "공통수학2"
+       }
+      ],
+      "10": [
+       {
+        "period": 1,
+        "subject": "한국사2"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 4,
+        "subject": "체육2"
+       },
+       {
+        "period": 5,
+        "subject": "통합과학2"
+       }
+      ],
+      "11": [
+       {
+        "period": 1,
+        "subject": "음악"
+       },
+       {
+        "period": 2,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 3,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 5,
+        "subject": "통합사회2"
+       }
+      ]
+     },
      "estimated": false,
      "meal": {
       "items": [
@@ -1626,6 +2388,258 @@
        "subject": "통합과학2"
       }
      ],
+     "timetables": {
+      "1": [
+       {
+        "period": 1,
+        "subject": "한문"
+       },
+       {
+        "period": 2,
+        "subject": "한국사2"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 5,
+        "subject": "공통영어2"
+       }
+      ],
+      "2": [
+       {
+        "period": 1,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "미술"
+       },
+       {
+        "period": 4,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 5,
+        "subject": "한국사2"
+       }
+      ],
+      "3": [
+       {
+        "period": 1,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 2,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 3,
+        "subject": "한국사2"
+       },
+       {
+        "period": 4,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 5,
+        "subject": "한문"
+       },
+       {
+        "period": 6,
+        "subject": "체육2"
+       },
+       {
+        "period": 7,
+        "subject": "통합과학2"
+       }
+      ],
+      "4": [
+       {
+        "period": 1,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 2,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "미술"
+       },
+       {
+        "period": 5,
+        "subject": "통합사회2"
+       }
+      ],
+      "5": [
+       {
+        "period": 1,
+        "subject": "체육2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 5,
+        "subject": "한국사2"
+       }
+      ],
+      "6": [
+       {
+        "period": 1,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 2,
+        "subject": "음악"
+       },
+       {
+        "period": 3,
+        "subject": "한국사2"
+       },
+       {
+        "period": 4,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 5,
+        "subject": "통합과학2"
+       }
+      ],
+      "7": [
+       {
+        "period": 1,
+        "subject": "한국사2"
+       },
+       {
+        "period": 2,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 3,
+        "subject": "체육2"
+       },
+       {
+        "period": 4,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 5,
+        "subject": "공통국어2"
+       }
+      ],
+      "8": [
+       {
+        "period": 1,
+        "subject": "음악"
+       },
+       {
+        "period": 2,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "과학탐구실험2"
+       },
+       {
+        "period": 5,
+        "subject": "진로활동"
+       }
+      ],
+      "9": [
+       {
+        "period": 1,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 2,
+        "subject": "과학탐구실험2"
+       },
+       {
+        "period": 3,
+        "subject": "한국사2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 5,
+        "subject": "체육2"
+       }
+      ],
+      "10": [
+       {
+        "period": 1,
+        "subject": "과학탐구실험2"
+       },
+       {
+        "period": 2,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 3,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 4,
+        "subject": "음악"
+       },
+       {
+        "period": 5,
+        "subject": "한국사2"
+       }
+      ],
+      "11": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "진로활동"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "체육2"
+       },
+       {
+        "period": 5,
+        "subject": "공통국어2"
+       }
+      ]
+     },
      "estimated": false,
      "meal": {
       "items": [
@@ -1669,6 +2683,250 @@
        "subject": "자율·자치활동"
       }
      ],
+     "timetables": {
+      "1": [
+       {
+        "period": 1,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 2,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 3,
+        "subject": "체육2"
+       },
+       {
+        "period": 4,
+        "subject": "한국사2"
+       },
+       {
+        "period": 5,
+        "subject": "자율·자치활동"
+       }
+      ],
+      "2": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "체육2"
+       },
+       {
+        "period": 3,
+        "subject": "한문"
+       },
+       {
+        "period": 4,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 5,
+        "subject": "자율·자치활동"
+       }
+      ],
+      "3": [
+       {
+        "period": 1,
+        "subject": "진로활동"
+       },
+       {
+        "period": 2,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 5,
+        "subject": "자율·자치활동"
+       }
+      ],
+      "4": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 4,
+        "subject": "한문"
+       },
+       {
+        "period": 5,
+        "subject": "자율·자치활동"
+       }
+      ],
+      "5": [
+       {
+        "period": 1,
+        "subject": "미술"
+       },
+       {
+        "period": 2,
+        "subject": "진로활동"
+       },
+       {
+        "period": 3,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 4,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 5,
+        "subject": "자율·자치활동"
+       }
+      ],
+      "6": [
+       {
+        "period": 1,
+        "subject": "음악"
+       },
+       {
+        "period": 2,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "체육2"
+       },
+       {
+        "period": 5,
+        "subject": "자율·자치활동"
+       }
+      ],
+      "7": [
+       {
+        "period": 1,
+        "subject": "체육2"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 4,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 5,
+        "subject": "자율·자치활동"
+       }
+      ],
+      "8": [
+       {
+        "period": 1,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 2,
+        "subject": "한국사2"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 5,
+        "subject": "자율·자치활동"
+       }
+      ],
+      "9": [
+       {
+        "period": 1,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 2,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 3,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 4,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 5,
+        "subject": "자율·자치활동"
+       }
+      ],
+      "10": [
+       {
+        "period": 1,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 4,
+        "subject": "음악"
+       },
+       {
+        "period": 5,
+        "subject": "자율·자치활동"
+       }
+      ],
+      "11": [
+       {
+        "period": 1,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 2,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "한국사2"
+       },
+       {
+        "period": 5,
+        "subject": "자율·자치활동"
+       }
+      ]
+     },
      "estimated": false,
      "meal": {
       "items": [
@@ -1722,6 +2980,254 @@
        "subject": "한국사2"
       }
      ],
+     "timetables": {
+      "1": [
+       {
+        "period": 1,
+        "subject": "한문"
+       },
+       {
+        "period": 2,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 3,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 4,
+        "subject": "미술"
+       },
+       {
+        "period": 5,
+        "subject": "공통수학2"
+       }
+      ],
+      "2": [
+       {
+        "period": 1,
+        "subject": "한국사2"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "한문"
+       },
+       {
+        "period": 4,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 5,
+        "subject": "공통국어2"
+       }
+      ],
+      "3": [
+       {
+        "period": 1,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 2,
+        "subject": "미술"
+       },
+       {
+        "period": 3,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 5,
+        "subject": "체육2"
+       },
+       {
+        "period": 6,
+        "subject": "한국사2"
+       }
+      ],
+      "4": [
+       {
+        "period": 1,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 2,
+        "subject": "체육2"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "미술"
+       },
+       {
+        "period": 5,
+        "subject": "공통수학2"
+       }
+      ],
+      "5": [
+       {
+        "period": 1,
+        "subject": "과학탐구실험2"
+       },
+       {
+        "period": 2,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "한문"
+       },
+       {
+        "period": 5,
+        "subject": "한국사2"
+       }
+      ],
+      "6": [
+       {
+        "period": 1,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 4,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 5,
+        "subject": "음악"
+       }
+      ],
+      "7": [
+       {
+        "period": 1,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 4,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 5,
+        "subject": "진로활동"
+       }
+      ],
+      "8": [
+       {
+        "period": 1,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "음악"
+       },
+       {
+        "period": 4,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 5,
+        "subject": "통합사회2"
+       }
+      ],
+      "9": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 3,
+        "subject": "한국사2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 5,
+        "subject": "공통영어2"
+       }
+      ],
+      "10": [
+       {
+        "period": 1,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 5,
+        "subject": "공통국어2"
+       }
+      ],
+      "11": [
+       {
+        "period": 1,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 2,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 3,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 4,
+        "subject": "한국사2"
+       },
+       {
+        "period": 5,
+        "subject": "체육2"
+       }
+      ]
+     },
      "estimated": false,
      "meal": {
       "items": [
@@ -1774,6 +3280,258 @@
        "subject": "미술"
       }
      ],
+     "timetables": {
+      "1": [
+       {
+        "period": 1,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 2,
+        "subject": "한문"
+       },
+       {
+        "period": 3,
+        "subject": "체육2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 5,
+        "subject": "한국사2"
+       }
+      ],
+      "2": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "과학탐구실험2"
+       },
+       {
+        "period": 4,
+        "subject": "한문"
+       },
+       {
+        "period": 5,
+        "subject": "공통영어2"
+       }
+      ],
+      "3": [
+       {
+        "period": 1,
+        "subject": "과학탐구실험2"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 4,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 5,
+        "subject": "한문"
+       },
+       {
+        "period": 6,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 7,
+        "subject": "미술"
+       }
+      ],
+      "4": [
+       {
+        "period": 1,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 2,
+        "subject": "체육2"
+       },
+       {
+        "period": 3,
+        "subject": "진로활동"
+       },
+       {
+        "period": 4,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 5,
+        "subject": "과학탐구실험2"
+       }
+      ],
+      "5": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "한국사2"
+       },
+       {
+        "period": 5,
+        "subject": "통합과학2"
+       }
+      ],
+      "6": [
+       {
+        "period": 1,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 2,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 5,
+        "subject": "공통국어2"
+       }
+      ],
+      "7": [
+       {
+        "period": 1,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "음악"
+       },
+       {
+        "period": 4,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 5,
+        "subject": "공통수학2"
+       }
+      ],
+      "8": [
+       {
+        "period": 1,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 2,
+        "subject": "음악"
+       },
+       {
+        "period": 3,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 4,
+        "subject": "한국사2"
+       },
+       {
+        "period": 5,
+        "subject": "공통영어2"
+       }
+      ],
+      "9": [
+       {
+        "period": 1,
+        "subject": "진로활동"
+       },
+       {
+        "period": 2,
+        "subject": "한국사2"
+       },
+       {
+        "period": 3,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 4,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 5,
+        "subject": "공통국어2"
+       }
+      ],
+      "10": [
+       {
+        "period": 1,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "체육2"
+       },
+       {
+        "period": 4,
+        "subject": "진로활동"
+       },
+       {
+        "period": 5,
+        "subject": "통합과학2"
+       }
+      ],
+      "11": [
+       {
+        "period": 1,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 2,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 5,
+        "subject": "공통수학2"
+       }
+      ]
+     },
      "estimated": false,
      "meal": {
       "items": [
@@ -1821,6 +3579,254 @@
        "subject": "통합과학2"
       }
      ],
+     "timetables": {
+      "1": [
+       {
+        "period": 1,
+        "subject": "진로활동"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 4,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 5,
+        "subject": "미술"
+       }
+      ],
+      "2": [
+       {
+        "period": 1,
+        "subject": "한국사2"
+       },
+       {
+        "period": 2,
+        "subject": "미술"
+       },
+       {
+        "period": 3,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 4,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 5,
+        "subject": "진로활동"
+       }
+      ],
+      "3": [
+       {
+        "period": 1,
+        "subject": "한문"
+       },
+       {
+        "period": 2,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 3,
+        "subject": "한국사2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 5,
+        "subject": "미술"
+       },
+       {
+        "period": 6,
+        "subject": "통합과학2"
+       }
+      ],
+      "4": [
+       {
+        "period": 1,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 2,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 3,
+        "subject": "한문"
+       },
+       {
+        "period": 4,
+        "subject": "한국사2"
+       },
+       {
+        "period": 5,
+        "subject": "공통영어2"
+       }
+      ],
+      "5": [
+       {
+        "period": 1,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 5,
+        "subject": "한문"
+       }
+      ],
+      "6": [
+       {
+        "period": 1,
+        "subject": "한국사2"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 5,
+        "subject": "과학탐구실험2"
+       }
+      ],
+      "7": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "음악"
+       },
+       {
+        "period": 3,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 4,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 5,
+        "subject": "한국사2"
+       }
+      ],
+      "8": [
+       {
+        "period": 1,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 2,
+        "subject": "체육2"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 5,
+        "subject": "공통영어2"
+       }
+      ],
+      "9": [
+       {
+        "period": 1,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "음악"
+       },
+       {
+        "period": 4,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 5,
+        "subject": "공통수학2"
+       }
+      ],
+      "10": [
+       {
+        "period": 1,
+        "subject": "한국사2"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 4,
+        "subject": "체육2"
+       },
+       {
+        "period": 5,
+        "subject": "통합과학2"
+       }
+      ],
+      "11": [
+       {
+        "period": 1,
+        "subject": "음악"
+       },
+       {
+        "period": 2,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 3,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 5,
+        "subject": "공통국어2"
+       }
+      ]
+     },
      "estimated": false,
      "meal": {
       "items": [
@@ -1872,6 +3878,258 @@
        "subject": "통합과학2"
       }
      ],
+     "timetables": {
+      "1": [
+       {
+        "period": 1,
+        "subject": "한문"
+       },
+       {
+        "period": 2,
+        "subject": "한국사2"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 5,
+        "subject": "공통영어2"
+       }
+      ],
+      "2": [
+       {
+        "period": 1,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "미술"
+       },
+       {
+        "period": 4,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 5,
+        "subject": "한국사2"
+       }
+      ],
+      "3": [
+       {
+        "period": 1,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 2,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 3,
+        "subject": "한국사2"
+       },
+       {
+        "period": 4,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 5,
+        "subject": "한문"
+       },
+       {
+        "period": 6,
+        "subject": "체육2"
+       },
+       {
+        "period": 7,
+        "subject": "통합과학2"
+       }
+      ],
+      "4": [
+       {
+        "period": 1,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 2,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "미술"
+       },
+       {
+        "period": 5,
+        "subject": "통합사회2"
+       }
+      ],
+      "5": [
+       {
+        "period": 1,
+        "subject": "체육2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 5,
+        "subject": "한국사2"
+       }
+      ],
+      "6": [
+       {
+        "period": 1,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 2,
+        "subject": "음악"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 5,
+        "subject": "통합과학2"
+       }
+      ],
+      "7": [
+       {
+        "period": 1,
+        "subject": "한국사2"
+       },
+       {
+        "period": 2,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 3,
+        "subject": "체육2"
+       },
+       {
+        "period": 4,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 5,
+        "subject": "공통국어2"
+       }
+      ],
+      "8": [
+       {
+        "period": 1,
+        "subject": "음악"
+       },
+       {
+        "period": 2,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "과학탐구실험2"
+       },
+       {
+        "period": 5,
+        "subject": "진로활동"
+       }
+      ],
+      "9": [
+       {
+        "period": 1,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 2,
+        "subject": "과학탐구실험2"
+       },
+       {
+        "period": 3,
+        "subject": "한국사2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 5,
+        "subject": "체육2"
+       }
+      ],
+      "10": [
+       {
+        "period": 1,
+        "subject": "과학탐구실험2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 4,
+        "subject": "음악"
+       },
+       {
+        "period": 5,
+        "subject": "한국사2"
+       }
+      ],
+      "11": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "진로활동"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "체육2"
+       },
+       {
+        "period": 5,
+        "subject": "음악"
+       }
+      ]
+     },
      "estimated": false,
      "meal": {
       "items": [
@@ -1915,6 +4173,250 @@
        "subject": "자율·자치활동"
       }
      ],
+     "timetables": {
+      "1": [
+       {
+        "period": 1,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 2,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 3,
+        "subject": "체육2"
+       },
+       {
+        "period": 4,
+        "subject": "한국사2"
+       },
+       {
+        "period": 5,
+        "subject": "자율·자치활동"
+       }
+      ],
+      "2": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "체육2"
+       },
+       {
+        "period": 3,
+        "subject": "한문"
+       },
+       {
+        "period": 4,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 5,
+        "subject": "자율·자치활동"
+       }
+      ],
+      "3": [
+       {
+        "period": 1,
+        "subject": "진로활동"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 5,
+        "subject": "자율·자치활동"
+       }
+      ],
+      "4": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 4,
+        "subject": "한문"
+       },
+       {
+        "period": 5,
+        "subject": "자율·자치활동"
+       }
+      ],
+      "5": [
+       {
+        "period": 1,
+        "subject": "미술"
+       },
+       {
+        "period": 2,
+        "subject": "진로활동"
+       },
+       {
+        "period": 3,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 4,
+        "subject": "미술"
+       },
+       {
+        "period": 5,
+        "subject": "자율·자치활동"
+       }
+      ],
+      "6": [
+       {
+        "period": 1,
+        "subject": "음악"
+       },
+       {
+        "period": 2,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 3,
+        "subject": "한국사2"
+       },
+       {
+        "period": 4,
+        "subject": "체육2"
+       },
+       {
+        "period": 5,
+        "subject": "자율·자치활동"
+       }
+      ],
+      "7": [
+       {
+        "period": 1,
+        "subject": "체육2"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 4,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 5,
+        "subject": "자율·자치활동"
+       }
+      ],
+      "8": [
+       {
+        "period": 1,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 2,
+        "subject": "한국사2"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 5,
+        "subject": "자율·자치활동"
+       }
+      ],
+      "9": [
+       {
+        "period": 1,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 2,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 3,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 5,
+        "subject": "자율·자치활동"
+       }
+      ],
+      "10": [
+       {
+        "period": 1,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 4,
+        "subject": "음악"
+       },
+       {
+        "period": 5,
+        "subject": "자율·자치활동"
+       }
+      ],
+      "11": [
+       {
+        "period": 1,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 2,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "한국사2"
+       },
+       {
+        "period": 5,
+        "subject": "자율·자치활동"
+       }
+      ]
+     },
      "estimated": false,
      "meal": {
       "items": [
@@ -1960,6 +4462,206 @@
        "subject": "진로활동"
       }
      ],
+     "timetables": {
+      "1": [
+       {
+        "period": 1,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 2,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 3,
+        "subject": "체육2"
+       },
+       {
+        "period": 4,
+        "subject": "한문"
+       }
+      ],
+      "2": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "체육2"
+       },
+       {
+        "period": 3,
+        "subject": "한문"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       }
+      ],
+      "3": [
+       {
+        "period": 1,
+        "subject": "진로활동"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "진로활동"
+       }
+      ],
+      "4": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       }
+      ],
+      "5": [
+       {
+        "period": 1,
+        "subject": "미술"
+       },
+       {
+        "period": 2,
+        "subject": "진로활동"
+       },
+       {
+        "period": 3,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 4,
+        "subject": "미술"
+       }
+      ],
+      "6": [
+       {
+        "period": 1,
+        "subject": "음악"
+       },
+       {
+        "period": 2,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "음악"
+       }
+      ],
+      "7": [
+       {
+        "period": 1,
+        "subject": "체육2"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 4,
+        "subject": "체육2"
+       }
+      ],
+      "8": [
+       {
+        "period": 1,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 2,
+        "subject": "한국사2"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "소프트웨어와 생활"
+       }
+      ],
+      "9": [
+       {
+        "period": 1,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 2,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 3,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 4,
+        "subject": "통합사회2"
+       }
+      ],
+      "10": [
+       {
+        "period": 1,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 4,
+        "subject": "공통영어2"
+       }
+      ],
+      "11": [
+       {
+        "period": 1,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 2,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "공통국어2"
+       }
+      ]
+     },
      "estimated": false,
      "meal": {
       "items": [
@@ -1999,6 +4701,206 @@
        "subject": "통합과학2"
       }
      ],
+     "timetables": {
+      "1": [
+       {
+        "period": 1,
+        "subject": "한문"
+       },
+       {
+        "period": 2,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "미술"
+       }
+      ],
+      "2": [
+       {
+        "period": 1,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 2,
+        "subject": "한국사2"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "공통영어2"
+       }
+      ],
+      "3": [
+       {
+        "period": 1,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 2,
+        "subject": "한문"
+       },
+       {
+        "period": 3,
+        "subject": "체육2"
+       },
+       {
+        "period": 4,
+        "subject": "통합과학2"
+       }
+      ],
+      "4": [
+       {
+        "period": 1,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 2,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 3,
+        "subject": "한국사2"
+       },
+       {
+        "period": 4,
+        "subject": "공통국어2"
+       }
+      ],
+      "5": [
+       {
+        "period": 1,
+        "subject": "체육2"
+       },
+       {
+        "period": 2,
+        "subject": "한국사2"
+       },
+       {
+        "period": 3,
+        "subject": "한문"
+       },
+       {
+        "period": 4,
+        "subject": "통합과학2"
+       }
+      ],
+      "6": [
+       {
+        "period": 1,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 2,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "공통영어2"
+       }
+      ],
+      "7": [
+       {
+        "period": 1,
+        "subject": "한국사2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 4,
+        "subject": "음악"
+       }
+      ],
+      "8": [
+       {
+        "period": 1,
+        "subject": "음악"
+       },
+       {
+        "period": 2,
+        "subject": "진로활동"
+       },
+       {
+        "period": 3,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 4,
+        "subject": "공통국어2"
+       }
+      ],
+      "9": [
+       {
+        "period": 1,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 2,
+        "subject": "체육2"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "통합사회2"
+       }
+      ],
+      "10": [
+       {
+        "period": 1,
+        "subject": "과학탐구실험2"
+       },
+       {
+        "period": 2,
+        "subject": "한국사2"
+       },
+       {
+        "period": 3,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       }
+      ],
+      "11": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "음악"
+       },
+       {
+        "period": 3,
+        "subject": "과학탐구실험2"
+       },
+       {
+        "period": 4,
+        "subject": "한국사2"
+       }
+      ]
+     },
      "estimated": false,
      "meal": {
       "items": [
@@ -2038,6 +4940,206 @@
        "subject": "통합과학2"
       }
      ],
+     "timetables": {
+      "1": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "미술"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       }
+      ],
+      "2": [
+       {
+        "period": 1,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 2,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 3,
+        "subject": "진로활동"
+       },
+       {
+        "period": 4,
+        "subject": "통합사회2"
+       }
+      ],
+      "3": [
+       {
+        "period": 1,
+        "subject": "체육2"
+       },
+       {
+        "period": 2,
+        "subject": "한국사2"
+       },
+       {
+        "period": 3,
+        "subject": "미술"
+       },
+       {
+        "period": 4,
+        "subject": "통합과학2"
+       }
+      ],
+      "4": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "한국사2"
+       },
+       {
+        "period": 3,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 4,
+        "subject": "미술"
+       }
+      ],
+      "5": [
+       {
+        "period": 1,
+        "subject": "한국사2"
+       },
+       {
+        "period": 2,
+        "subject": "체육2"
+       },
+       {
+        "period": 3,
+        "subject": "한문"
+       },
+       {
+        "period": 4,
+        "subject": "공통국어2"
+       }
+      ],
+      "6": [
+       {
+        "period": 1,
+        "subject": "음악"
+       },
+       {
+        "period": 2,
+        "subject": "진로활동"
+       },
+       {
+        "period": 3,
+        "subject": "과학탐구실험2"
+       },
+       {
+        "period": 4,
+        "subject": "소프트웨어와 생활"
+       }
+      ],
+      "7": [
+       {
+        "period": 1,
+        "subject": "진로활동"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "한국사2"
+       },
+       {
+        "period": 4,
+        "subject": "과학탐구실험2"
+       }
+      ],
+      "8": [
+       {
+        "period": 1,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 2,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 3,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 4,
+        "subject": "한국사2"
+       }
+      ],
+      "9": [
+       {
+        "period": 1,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 2,
+        "subject": "음악"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "체육2"
+       }
+      ],
+      "10": [
+       {
+        "period": 1,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 2,
+        "subject": "한국사2"
+       },
+       {
+        "period": 3,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 4,
+        "subject": "통합사회2"
+       }
+      ],
+      "11": [
+       {
+        "period": 1,
+        "subject": "체육2"
+       },
+       {
+        "period": 2,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "공통영어2"
+       }
+      ]
+     },
      "estimated": false,
      "meal": {
       "items": [
@@ -2077,6 +5179,206 @@
        "subject": "체육2"
       }
      ],
+     "timetables": {
+      "1": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 3,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 4,
+        "subject": "공통국어2"
+       }
+      ],
+      "2": [
+       {
+        "period": 1,
+        "subject": "미술"
+       },
+       {
+        "period": 2,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 3,
+        "subject": "한국사2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       }
+      ],
+      "3": [
+       {
+        "period": 1,
+        "subject": "한국사2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "한문"
+       },
+       {
+        "period": 4,
+        "subject": "체육2"
+       }
+      ],
+      "4": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "미술"
+       },
+       {
+        "period": 3,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 4,
+        "subject": "한국사2"
+       }
+      ],
+      "5": [
+       {
+        "period": 1,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "한국사2"
+       },
+       {
+        "period": 4,
+        "subject": "한문"
+       }
+      ],
+      "6": [
+       {
+        "period": 1,
+        "subject": "한국사2"
+       },
+       {
+        "period": 2,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 3,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       }
+      ],
+      "7": [
+       {
+        "period": 1,
+        "subject": "체육2"
+       },
+       {
+        "period": 2,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "소프트웨어와 생활"
+       }
+      ],
+      "8": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "과학탐구실험2"
+       },
+       {
+        "period": 3,
+        "subject": "진로활동"
+       },
+       {
+        "period": 4,
+        "subject": "통합사회2"
+       }
+      ],
+      "9": [
+       {
+        "period": 1,
+        "subject": "한국사2"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "체육2"
+       },
+       {
+        "period": 4,
+        "subject": "공통국어2"
+       }
+      ],
+      "10": [
+       {
+        "period": 1,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 2,
+        "subject": "음악"
+       },
+       {
+        "period": 3,
+        "subject": "한국사2"
+       },
+       {
+        "period": 4,
+        "subject": "공통영어2"
+       }
+      ],
+      "11": [
+       {
+        "period": 1,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 2,
+        "subject": "체육2"
+       },
+       {
+        "period": 3,
+        "subject": "음악"
+       },
+       {
+        "period": 4,
+        "subject": "과학탐구실험2"
+       }
+      ]
+     },
      "estimated": false,
      "meal": {
       "items": [
@@ -2116,6 +5418,206 @@
        "subject": "진로활동"
       }
      ],
+     "timetables": {
+      "1": [
+       {
+        "period": 1,
+        "subject": "미술"
+       },
+       {
+        "period": 2,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 3,
+        "subject": "체육2"
+       },
+       {
+        "period": 4,
+        "subject": "한문"
+       }
+      ],
+      "2": [
+       {
+        "period": 1,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 2,
+        "subject": "체육2"
+       },
+       {
+        "period": 3,
+        "subject": "한문"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       }
+      ],
+      "3": [
+       {
+        "period": 1,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "진로활동"
+       }
+      ],
+      "4": [
+       {
+        "period": 1,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       }
+      ],
+      "5": [
+       {
+        "period": 1,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 2,
+        "subject": "진로활동"
+       },
+       {
+        "period": 3,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 4,
+        "subject": "미술"
+       }
+      ],
+      "6": [
+       {
+        "period": 1,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 2,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "음악"
+       }
+      ],
+      "7": [
+       {
+        "period": 1,
+        "subject": "음악"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 4,
+        "subject": "체육2"
+       }
+      ],
+      "8": [
+       {
+        "period": 1,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 2,
+        "subject": "한국사2"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "소프트웨어와 생활"
+       }
+      ],
+      "9": [
+       {
+        "period": 1,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 2,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 3,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 4,
+        "subject": "통합사회2"
+       }
+      ],
+      "10": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 4,
+        "subject": "공통영어2"
+       }
+      ],
+      "11": [
+       {
+        "period": 1,
+        "subject": "한국사2"
+       },
+       {
+        "period": 2,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "공통국어2"
+       }
+      ]
+     },
      "estimated": false,
      "meal": {
       "items": [],

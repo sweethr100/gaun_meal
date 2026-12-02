@@ -35,7 +35,8 @@ KST = timezone(timedelta(hours=9))
 ATPT_CODE = "J10"
 SCHUL_CODE = "7530974"
 GRADE = "1"
-CLASS_NM = "3"
+CLASSES = [str(c) for c in range(1, 12)]
+DEFAULT_CLASS = "3"
 
 NEIS_TT = "https://open.neis.go.kr/hub/hisTimetable"
 NEIS_MEAL = "https://open.neis.go.kr/hub/mealServiceDietInfo"
@@ -113,9 +114,9 @@ def _neis_rows(url: str, params: dict) -> list[dict]:
     return rows
 
 
-def fetch_timetable_day(d: date) -> list[dict]:
-    """하루치 시간표. NEIS OpenAPI는 응답을 한 번에 5행까지만 주므로
-    (pSize·pIndex를 줘도 5행 고정) 6·7교시는 예비 시간표로 보탠다."""
+def fetch_timetable_day(d: date, class_nm: str = DEFAULT_CLASS) -> list[dict]:
+    """하루치 시간표 (특정 반). NEIS OpenAPI는 응답을 한 번에 5행까지만 주므로
+    (pSize·pIndex를 줘도 5행 고정) 3반의 경우 6·7교시를 예비 시간표로 보탠다."""
     ymd = d.strftime("%Y%m%d")
     rows = _neis_rows(
         NEIS_TT,
@@ -126,7 +127,7 @@ def fetch_timetable_day(d: date) -> list[dict]:
             "ATPT_OFCDC_SC_CODE": ATPT_CODE,
             "SD_SCHUL_CODE": SCHUL_CODE,
             "GRADE": GRADE,
-            "CLASS_NM": CLASS_NM,
+            "CLASS_NM": class_nm,
             "TI_FROM_YMD": ymd,
             "TI_TO_YMD": ymd,
         },
@@ -142,33 +143,43 @@ def fetch_timetable_day(d: date) -> list[dict]:
             periods[period] = subject
     items = [{"period": p, "subject": s} for p, s in sorted(periods.items())]
 
-    # 5행에서 잘린 경우(6·7교시)만 예비 시간표로 보충한다.
-    # 같은 과목이 이미 그 날 들어 있으면 넣지 않는다(5교시·6교시 중복 방지).
-    # 수능일·휴업일처럼 수업이 아닌 날에는 보충하지 않는다.
-    holiday = any(
-        re.search(r"휴업|시험일|개교기념|재량|방학|행사일", subject)
-        for subject in periods.values()
-    )
-    if len(items) == 5 and not holiday:
-        base = FALLBACK_TIMETABLE.get(d.weekday(), [])
-        present = {subject for subject in periods.values()}
-        for idx in range(6, len(base) + 1):
-            subject = base[idx - 1]
-            if idx in periods or subject in present:
-                continue
-            items.append({"period": idx, "subject": subject})
-            present.add(subject)
-        items.sort(key=lambda x: x["period"])
+    # 3반의 경우 5행에서 잘린 경우만 예비 시간표로 보충
+    if class_nm == "3":
+        holiday = any(
+            re.search(r"휴업|시험일|개교기념|재량|방학|행사일", subject)
+            for subject in periods.values()
+        )
+        if len(items) == 5 and not holiday:
+            base = FALLBACK_TIMETABLE.get(d.weekday(), [])
+            present = {subject for subject in periods.values()}
+            for idx in range(6, len(base) + 1):
+                subject = base[idx - 1]
+                if idx in periods or subject in present:
+                    continue
+                items.append({"period": idx, "subject": subject})
+                present.add(subject)
+            items.sort(key=lambda x: x["period"])
     return items
 
 
-def fetch_timetable(monday: date) -> dict[str, list[dict]]:
-    """월~금 시간표를 날짜(YYYYMMDD)별로. 각 날짜를 따로 물어야 다른 요일이 나온다."""
-    by_day: dict[str, list[dict]] = {}
+def fetch_timetable_day_all(d: date) -> dict[str, list[dict]]:
+    """모든 반(1~11반)의 하루 시간표."""
+    by_class: dict[str, list[dict]] = {}
+    for c in CLASSES:
+        by_class[c] = fetch_timetable_day(d, class_nm=c)
+        time.sleep(0.04)
+    return by_class
+
+
+def fetch_timetable(monday: date) -> dict[str, dict[str, list[dict]]]:
+    """월~금 시간표를 날짜(YYYYMMDD)별, 반별로.
+    반환: {YYYYMMDD: {"1": [...], "2": [...], ..., "11": [...]}}
+    """
+    by_day: dict[str, dict[str, list[dict]]] = {}
     for i in range(5):
         d = monday + timedelta(days=i)
-        by_day[d.strftime("%Y%m%d")] = fetch_timetable_day(d)
-        time.sleep(0.15)
+        by_day[d.strftime("%Y%m%d")] = fetch_timetable_day_all(d)
+        time.sleep(0.08)
     return by_day
 
 
@@ -302,7 +313,8 @@ def build_week(monday: date, photo_cache: dict[str, str]) -> dict:
         ymd = d.strftime("%Y%m%d")
         iso = d.strftime("%Y-%m-%d")
 
-        items = timetable.get(ymd) or []
+        day_timetables = timetable.get(ymd) or {}
+        items = day_timetables.get("3") or []
         estimated = False
         if not items and not week_has_timetable:
             # 이 주가 NEIS에 통째로 아직 없는 경우(주로 먼 미래)만 예비 시간표로 채우고 '예상' 표시
@@ -310,6 +322,7 @@ def build_week(monday: date, photo_cache: dict[str, str]) -> dict:
                 {"period": p, "subject": s}
                 for p, s in enumerate(FALLBACK_TIMETABLE.get(i, []), start=1)
             ]
+            day_timetables["3"] = items
             estimated = True
 
         meal = meals.get(ymd) or {"items": [], "cal": ""}
@@ -331,6 +344,7 @@ def build_week(monday: date, photo_cache: dict[str, str]) -> dict:
                 "label": f"{d.month}/{d.day}",
                 "weekday": WEEKDAYS[i],
                 "timetable": items,
+                "timetables": day_timetables,
                 "estimated": estimated,
                 "meal": {
                     "items": meal["items"],
@@ -439,7 +453,9 @@ def main() -> int:
     )
     payload = {
         "school": "가운고등학교",
-        "grade_class": "1학년 3반",
+        "grade_class": "1학년",
+        "classes": CLASSES,
+        "default_class": DEFAULT_CLASS,
         "generated_at": datetime.now(KST).isoformat(timespec="seconds"),
         "today": today.strftime("%Y-%m-%d"),
         "current_week": current_monday.strftime("%Y-%m-%d"),
