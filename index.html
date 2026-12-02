@@ -714,8 +714,7 @@
           const items = getTimetable(day);
           const lastEnd = items.length ? (PERIOD_TIMES[items[items.length - 1].period] || ["", "16:00"])[1] : "16:00";
           if (now >= toMin(lastEnd)) {
-            msg = "오늘 수업 끝났어요";
-            ended = true;
+            msg = "";
           } else if (now < toMin("13:00")) {
             const nextIt = items.find((x) => PERIOD_TIMES[x.period] && now < toMin(PERIOD_TIMES[x.period][0]));
             msg = nextIt && nextIt.period < 5
