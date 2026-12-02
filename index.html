@@ -247,13 +247,43 @@
       display: flex;
       align-items: center;
       gap: 11px;
-      padding: 10px 12px;
-      border-radius: 12px;
+      padding: 11px 13px;
+      border-radius: 14px;
       background: var(--card-sub);
+      transition: background .15s ease, transform .12s ease;
     }
-    .tt-row.now { background: var(--accent-soft); outline: 1.5px solid var(--accent); }
-    .tt-row.done { opacity: .55; }
+    .tt-row.now {
+      background: var(--accent);
+      color: var(--bg);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+    }
+    .tt-row.now .tt-time { color: var(--bg); opacity: .78; }
+    .tt-row.next {
+      background: var(--accent-soft);
+      color: var(--accent-ink);
+      outline: 1.5px solid var(--dot);
+    }
+    .tt-row.next .tt-time { color: var(--accent-ink); opacity: .82; }
+    .tt-row.done { opacity: .48; }
     .tt-row.lunch { background: var(--lunch-bg); color: var(--lunch-text); }
+    .tt-row.lunch.now { background: var(--accent); color: var(--bg); }
+    .tt-row.lunch.now .tt-time { color: var(--bg); opacity: .78; }
+    .tt-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+    .tt-badge.live { background: #ffe26a; color: #1a1a1a; }
+    .tt-badge.live .b-dot {
+      width: 5px; height: 5px; border-radius: 50%; background: #1a1a1a;
+      animation: pulse 1.6s ease-in-out infinite;
+    }
+    .tt-badge.up { background: rgba(110, 78, 0, 0.12); color: var(--accent-ink); }
     .tt-per { width: 46px; font-size: 12.5px; font-weight: 800; flex-shrink: 0; }
     .tt-subj { font-size: 15px; font-weight: 700; flex: 1; word-break: keep-all; }
     .tt-time { font-size: 11.5px; color: var(--muted); font-variant-numeric: tabular-nums; flex-shrink: 0; }
@@ -618,23 +648,40 @@
       const isToday = day.date === todayIso();
       const now = nowMinutes();
       let lunchInserted = false;
+      let anyNow = isToday && now >= 13 * 60 && now < 14 * 60;
+      if (isToday && !anyNow) {
+        anyNow = items.some((it) => {
+          const t = PERIOD_TIMES[it.period];
+          return t && now >= toMin(t[0]) && now < toMin(t[1]);
+        });
+      }
+      let nextMarked = false;
 
       items.forEach((item) => {
         if (item.period >= 5 && !lunchInserted) {
           lunchInserted = true;
           const lunchEl = document.createElement("div");
           const lunchNow = isToday && now >= 13 * 60 && now < 14 * 60;
-          lunchEl.className = "tt-row lunch" + (lunchNow ? " now" : "");
-          lunchEl.innerHTML = `<span class="tt-per">점심</span><span class="tt-subj">점심시간 🍽️</span><span class="tt-time">13:00~14:00</span>`;
+          const lunchNext = isToday && !anyNow && !nextMarked && now < 13 * 60;
+          if (lunchNext) nextMarked = true;
+          lunchEl.className = "tt-row lunch" + (lunchNow ? " now" : lunchNext ? " next" : "");
+          const lBadge = lunchNow ? `<span class="tt-badge live"><span class="b-dot"></span>지금</span>`
+            : lunchNext ? `<span class="tt-badge up">다음</span>` : "";
+          lunchEl.innerHTML = `<span class="tt-per">점심</span><span class="tt-subj">점심시간 🍽️</span>${lBadge}<span class="tt-time">13:00~14:00</span>`;
           ttList.appendChild(lunchEl);
         }
         const times = PERIOD_TIMES[item.period] || ["", ""];
         const isNow = isToday && times[0] && now >= toMin(times[0]) && now < toMin(times[1]);
         const isDone = isToday && times[1] && now >= toMin(times[1]);
+        const isNext = isToday && !anyNow && !nextMarked && times[0] && now < toMin(times[0]);
+        if (isNext) nextMarked = true;
         const row = document.createElement("div");
-        row.className = "tt-row" + (isNow ? " now" : "") + (!isNow && isDone ? " done" : "");
+        row.className = "tt-row" + (isNow ? " now" : isNext ? " next" : "") + (!isNow && !isNext && isDone ? " done" : "");
+        const badge = isNow ? `<span class="tt-badge live"><span class="b-dot"></span>지금</span>`
+          : isNext ? `<span class="tt-badge up">다음</span>` : "";
         row.innerHTML = `<span class="tt-per">${item.period}교시</span>` +
           `<span class="tt-subj">${escapeHtml(item.subject)}</span>` +
+          badge +
           `<span class="tt-time">${times[0]}~${times[1]}</span>`;
         ttList.appendChild(row);
       });
@@ -656,7 +703,21 @@
             break;
           }
         }
-        if (!msg && now >= toMin("17:00")) msg = "오늘 수업 끝났어요";
+        if (!msg) {
+          const items = getTimetable(day);
+          const lastEnd = items.length ? (PERIOD_TIMES[items[items.length - 1].period] || ["", "16:00"])[1] : "16:00";
+          if (now >= toMin(lastEnd)) {
+            msg = "오늘 수업 끝났어요";
+          } else if (now < toMin("13:00")) {
+            const nextIt = items.find((x) => PERIOD_TIMES[x.period] && now < toMin(PERIOD_TIMES[x.period][0]));
+            msg = nextIt && nextIt.period < 5
+              ? `쉬는 시간 · 곧 ${nextIt.period}교시 ${nextIt.subject}`
+              : "쉬는 시간 · 곧 점심시간 🍱";
+          } else {
+            const nextIt = items.find((x) => PERIOD_TIMES[x.period] && now < toMin(PERIOD_TIMES[x.period][0]));
+            if (nextIt) msg = `쉬는 시간 · 곧 ${nextIt.period}교시 ${nextIt.subject}`;
+          }
+        }
       }
       if (msg) { text.textContent = msg; strip.classList.add("on"); }
       else strip.classList.remove("on");
