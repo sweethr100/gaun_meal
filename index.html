@@ -272,9 +272,11 @@
     }
     .tt-row.next .tt-time { color: var(--accent-ink); opacity: .82; }
     .tt-row.done { opacity: .48; }
-    .tt-row.lunch { background: var(--lunch-bg); color: var(--lunch-text); }
+    .tt-row.lunch { background: var(--card-sub); color: var(--text); }
     .tt-row.lunch.now { background: var(--accent); color: var(--bg); }
     .tt-row.lunch.now .tt-time { color: var(--bg); opacity: .78; }
+    .tt-row.lunch.next { background: var(--accent-soft); color: var(--accent-ink); }
+    .tt-row.lunch.next .tt-time { color: var(--accent-ink); opacity: .82; }
     .tt-badge {
       display: inline-flex;
       align-items: center;
@@ -294,7 +296,6 @@
     .tt-per { width: 46px; font-size: 12.5px; font-weight: 800; flex-shrink: 0; }
     .tt-subj { font-size: 15px; font-weight: 700; flex: 1; word-break: keep-all; }
     .tt-time { font-size: 11.5px; color: var(--muted); font-variant-numeric: tabular-nums; flex-shrink: 0; }
-    .tt-row.lunch .tt-time { color: var(--lunch-text); opacity: .85; }
     .empty-msg { color: var(--muted); font-size: 13.5px; padding: 16px 6px; text-align: center; }
 
     .now-strip {
@@ -671,9 +672,10 @@
           lunchInserted = true;
           const lunchEl = document.createElement("div");
           const lunchNow = isToday && now >= 13 * 60 && now < 14 * 60;
+          const lunchDone = isToday && now >= 14 * 60;
           const lunchNext = isToday && !anyNow && !nextMarked && now < 13 * 60;
           if (lunchNext) nextMarked = true;
-          lunchEl.className = "tt-row lunch" + (lunchNow ? " now" : lunchNext ? " next" : "");
+          lunchEl.className = "tt-row lunch" + (lunchNow ? " now" : lunchNext ? " next" : "") + (!lunchNow && !lunchNext && lunchDone ? " done" : "");
           const lBadge = lunchNow ? `<span class="tt-badge live"><span class="b-dot"></span>지금</span>`
             : lunchNext ? `<span class="tt-badge up">다음</span>` : "";
           lunchEl.innerHTML = `<span class="tt-per">점심</span><span class="tt-subj">점심시간</span>${lBadge}<span class="tt-time">13:00~14:00</span>`;
