@@ -93,24 +93,26 @@
     }
     .class-select {
       font-family: inherit;
-      font-size: 14px;
+      font-size: 13px;
       font-weight: 700;
       color: var(--text);
-      background-color: var(--card);
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%237a7a74' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+      background-color: var(--card-sub);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='11' viewBox='0 0 24 24' fill='none' stroke='%237a7a74' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
       background-repeat: no-repeat;
-      background-position: right 9px center;
+      background-position: right 8px center;
       appearance: none;
       -webkit-appearance: none;
       border: 1px solid var(--border);
       border-radius: 999px;
-      padding: 5px 25px 5px 12px;
+      padding: 4px 23px 4px 10px;
       cursor: pointer;
       outline: none;
       vertical-align: middle;
-      box-shadow: var(--shadow);
-      transition: border-color .15s ease;
+      box-shadow: none;
+      transition: border-color .15s ease, background .15s ease;
     }
+    .class-select:focus { border-color: var(--accent); }
+    .class-select:hover { background-color: var(--border); }
     .class-select:focus { border-color: var(--accent); }
     .week-btn {
       border: 0;
@@ -377,22 +379,7 @@
   <div class="wrap">
     <div class="header">
       <div class="title-area">
-        <h1 style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-          <span>🍱 가운고 1학년</span>
-          <select id="classSelect" class="class-select" aria-label="반 선택">
-            <option value="1">1반</option>
-            <option value="2">2반</option>
-            <option value="3" selected>3반</option>
-            <option value="4">4반</option>
-            <option value="5">5반</option>
-            <option value="6">6반</option>
-            <option value="7">7반</option>
-            <option value="8">8반</option>
-            <option value="9">9반</option>
-            <option value="10">10반</option>
-            <option value="11">11반</option>
-          </select>
-        </h1>
+        <h1>🍱 가운고</h1>
         <p id="weekLabel">불러오는 중…</p>
       </div>
       <div class="week-nav">
@@ -420,7 +407,25 @@
 
       <section class="card">
         <div class="card-head">
-          <h2>📚 시간표</h2>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <h2>📚 시간표</h2>
+            <div style="display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:700;color:var(--muted);">
+              <span>1학년</span>
+              <select id="classSelect" class="class-select" aria-label="반 선택">
+                <option value="1">1반</option>
+                <option value="2">2반</option>
+                <option value="3" selected>3반</option>
+                <option value="4">4반</option>
+                <option value="5">5반</option>
+                <option value="6">6반</option>
+                <option value="7">7반</option>
+                <option value="8">8반</option>
+                <option value="9">9반</option>
+                <option value="10">10반</option>
+                <option value="11">11반</option>
+              </select>
+            </div>
+          </div>
           <span class="chip" id="ttCount"></span>
         </div>
         <div class="tt-list" id="ttList"></div>
