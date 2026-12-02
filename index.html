@@ -316,34 +316,49 @@
     @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
 
     footer {
-      margin: 28px auto 8px;
-      padding: 4px 4px 0;
+      margin: 32px auto 16px;
+      padding: 0 4px;
       max-width: 980px;
       display: flex;
+      flex-direction: column;
       align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      font-size: 11.5px;
+      justify-content: center;
+      gap: 10px;
+      font-size: 12px;
       color: var(--muted);
-      flex-wrap: wrap;
+      text-align: center;
     }
-    footer .meta { display: flex; align-items: center; gap: 6px; }
-    footer .actions { display: flex; align-items: center; gap: 6px; }
+    footer .actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
     footer button {
       font-family: inherit;
-      font-size: 11.5px;
+      font-size: 12px;
       font-weight: 700;
-      color: var(--muted);
+      color: var(--text);
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 999px;
-      padding: 7px 12px;
+      padding: 7px 14px;
       box-shadow: var(--shadow);
       cursor: pointer;
+      transition: background .15s ease, transform .08s ease;
     }
-    footer button:hover { color: var(--text); }
-    footer button.install { color: var(--accent); border-color: var(--accent); display: none; }
-    footer button.install.show { display: inline-block; }
+    footer button:active { transform: scale(.97); }
+    footer button:hover { background: var(--card-sub); }
+    footer button.install {
+      display: none;
+    }
+    footer button.install.show { display: inline-flex; align-items: center; gap: 4px; }
+    footer .meta {
+      font-size: 11.5px;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
 
     .modal {
       position: fixed; inset: 0; background: rgba(0,0,0,.88);
@@ -414,12 +429,14 @@
   </div>
 
   <footer class="wrap">
-    <div class="meta">
-      <span id="updatedAt">데이터 불러오는 중…</span>
+    <div class="actions">
       <button id="refreshBtn" type="button">새로고침</button>
       <button class="install" id="installBtn" type="button">홈 화면에 추가</button>
     </div>
-    <span id="netState"></span>
+    <div class="meta">
+      <span id="updatedAt">데이터 불러오는 중…</span>
+      <span id="netState"></span>
+    </div>
   </footer>
 
   <div class="modal" id="photoModal">
