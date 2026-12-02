@@ -1,0 +1,2166 @@
+{
+ "school": "가운고등학교",
+ "grade_class": "1학년 3반",
+ "generated_at": "2026-12-02T21:51:37+09:00",
+ "today": "2026-12-02",
+ "current_week": "2026-11-30",
+ "week_starts": [
+  "2026-10-19",
+  "2026-10-26",
+  "2026-11-02",
+  "2026-11-09",
+  "2026-11-16",
+  "2026-11-23",
+  "2026-11-30",
+  "2026-12-07",
+  "2026-12-14"
+ ],
+ "photo_days": 3,
+ "weeks": {
+  "2026-10-19": {
+   "week_start": "2026-10-19",
+   "week_end": "2026-10-23",
+   "days": [
+    {
+     "date": "2026-10-19",
+     "ymd": "20261019",
+     "label": "10/19",
+     "weekday": "월",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 2,
+       "subject": "미술"
+      },
+      {
+       "period": 3,
+       "subject": "통합과학2"
+      },
+      {
+       "period": 4,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 5,
+       "subject": "체육2"
+      }
+     ],
+     "estimated": false,
+     "meal": {
+      "items": [
+       "칼슘보리밥+",
+       "조갯살미역국+ (5.6.18)",
+       "한입동파육조림+ (5.6.10.13.18)",
+       "찐만두(고기/김치)풀+ (1.5.6.10.16.18)",
+       "청경채무침+",
+       "배추김치+ (9)",
+       "골라먹는우유(에몽)@ (2.5)",
+       "황치즈쿠키@ (1.2.4.5.6)"
+      ],
+      "cal": "743.1 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-10-20",
+     "ymd": "20261020",
+     "label": "10/20",
+     "weekday": "화",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "과학탐구실험2"
+      },
+      {
+       "period": 2,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 3,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 4,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 5,
+       "subject": "한문"
+      },
+      {
+       "period": 6,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 7,
+       "subject": "미술"
+      }
+     ],
+     "estimated": true,
+     "meal": {
+      "items": [
+       "칼슘흑미밥+",
+       "나주곰탕(하이)@ (1.5.6.9.13.16.18)",
+       "콩나물파채무침+ (5.6.13)",
+       "스크램블에그+ (1.2.5.6.10.15.16)",
+       "삼겹살주꾸미볶음+ (5.6.10.12.13.18)",
+       "배추김치+ (9)",
+       "포카리(캔)+",
+       "아프로텐핏젤@"
+      ],
+      "cal": "577.3 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-10-21",
+     "ymd": "20261021",
+     "label": "10/21",
+     "weekday": "수",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "한문"
+      },
+      {
+       "period": 2,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 3,
+       "subject": "한국사2"
+      },
+      {
+       "period": 4,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 5,
+       "subject": "미술"
+      },
+      {
+       "period": 6,
+       "subject": "통합과학2"
+      }
+     ],
+     "estimated": true,
+     "meal": {
+      "items": [
+       "두가지맛김밥@ (1.2.5.6.10)",
+       "보조밥+",
+       "오징어어묵무침@ (1.5.6.13.17)",
+       "잔치국수(주찬)@ (1.5.6.9.13.18)",
+       "왕새우튀김&마요소스@ (1.5.6.9.12.13)",
+       "양념김치+ (9.13)",
+       "오렌지(40)+"
+      ],
+      "cal": "555.4 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-10-22",
+     "ymd": "20261022",
+     "label": "10/22",
+     "weekday": "목",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 2,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 3,
+       "subject": "한국사2"
+      },
+      {
+       "period": 4,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 5,
+       "subject": "한문"
+      },
+      {
+       "period": 6,
+       "subject": "체육2"
+      },
+      {
+       "period": 7,
+       "subject": "통합과학2"
+      }
+     ],
+     "estimated": true,
+     "meal": {
+      "items": [
+       "김가루*귀리밥*고추참치@ (1.5.6.13)",
+       "시금치된장국+ (5.6)",
+       "그린빈양배추볶음@ (2.5.6.10.13.18)",
+       "싸이치킨*소스*두가지맛볼@ (1.2.5.6.10.12.13.15.16)",
+       "백김치+ (9)",
+       "클룹음료(택1)@"
+      ],
+      "cal": "484.9 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-10-23",
+     "ymd": "20261023",
+     "label": "10/23",
+     "weekday": "금",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "진로활동"
+      },
+      {
+       "period": 2,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 3,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 4,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 5,
+       "subject": "자율·자치활동"
+      },
+      {
+       "period": 6,
+       "subject": "자율·자치활동"
+      }
+     ],
+     "estimated": true,
+     "meal": {
+      "items": [
+       "해물빠에야@ (2.5.6.9.10.12.13.16.17.18)",
+       "달걀실파국@ (1.5.6.9)",
+       "이탈리안치즈샐러드@ (1.2.5.6.12)",
+       "돈마호크스테이크(쉪지원@) (1.2.5.6.10.12.13.15)",
+       "블루베리단호박범벅@ (1.2.5.6.13)",
+       "배추김치+ (9)",
+       "골라먹는아이스(힐)@ (1.2.5)",
+       "모듬피클@"
+      ],
+      "cal": "340.5 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    }
+   ]
+  },
+  "2026-10-26": {
+   "week_start": "2026-10-26",
+   "week_end": "2026-10-30",
+   "days": [
+    {
+     "date": "2026-10-26",
+     "ymd": "20261026",
+     "label": "10/26",
+     "weekday": "월",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 2,
+       "subject": "미술"
+      },
+      {
+       "period": 3,
+       "subject": "통합과학2"
+      },
+      {
+       "period": 4,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 5,
+       "subject": "한국사2"
+      }
+     ],
+     "estimated": false,
+     "meal": {
+      "items": [
+       "칼슘흑미밥+",
+       "쇠고기꽃떡국@ (1.5.6.10.13.16.18)",
+       "고구마줄기무침@ (5.6.13)",
+       "오리훈제포케샐러드@ (1.2.5.6.12.13)",
+       "깍두기+ (9)",
+       "믹스베리씨음료@",
+       "에그타르트+ (1.2.5.6)"
+      ],
+      "cal": "773.8 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-10-27",
+     "ymd": "20261027",
+     "label": "10/27",
+     "weekday": "화",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "과학탐구실험2"
+      },
+      {
+       "period": 2,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 3,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 4,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 5,
+       "subject": "한문"
+      },
+      {
+       "period": 6,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 7,
+       "subject": "미술"
+      }
+     ],
+     "estimated": true,
+     "meal": {
+      "items": [
+       "귀리밥+",
+       "육개장+ (1.2.5.6.10.13.16)",
+       "로메인시저샐러드+ (1.2.5.6.10.12.13)",
+       "너비아니구이&파채+ (1.5.6.10.13.15.18)",
+       "명태필렛구이*살사소스별도@ (2.5.12.13)",
+       "배추김치+ (9)",
+       "생과일(골드파인애플)@"
+      ],
+      "cal": "586.3 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-10-28",
+     "ymd": "20261028",
+     "label": "10/28",
+     "weekday": "수",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "한문"
+      },
+      {
+       "period": 2,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 3,
+       "subject": "한국사2"
+      },
+      {
+       "period": 4,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 5,
+       "subject": "미술"
+      },
+      {
+       "period": 6,
+       "subject": "통합과학2"
+      }
+     ],
+     "estimated": true,
+     "meal": {
+      "items": [
+       "짜장밥+ (2.5.6.10.13.16)",
+       "백짬뽕국(가운)@ (5.6.9.10.13.17.18)",
+       "꼬들오이지무침+ (13)",
+       "베이컨숙주볶음+ (5.6.10.13.18)",
+       "찹쌀꿔바로우&소스 (1.5.6.10.11.12.13)",
+       "배추겉절이+ (9)",
+       "랜덤두유(미숫/검은콩)@ (5)"
+      ],
+      "cal": "682.4 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-10-29",
+     "ymd": "20261029",
+     "label": "10/29",
+     "weekday": "목",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 2,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 3,
+       "subject": "한국사2"
+      },
+      {
+       "period": 4,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 5,
+       "subject": "한문"
+      },
+      {
+       "period": 6,
+       "subject": "체육2"
+      },
+      {
+       "period": 7,
+       "subject": "통합과학2"
+      }
+     ],
+     "estimated": true,
+     "meal": {
+      "items": [
+       "비벼진비빔밥*참기름(소포장)@ (5.6.13.16)",
+       "얼갈이된장국+ (5.6.16)",
+       "느타리초무침+ (5.6.13)",
+       "즉석피자&소스@ (1.2.5.6.9.10.12.13.15.16.18)",
+       "배추겉절이+ (9)",
+       "골라먹는음료@(나랑드)"
+      ],
+      "cal": "825.6 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-10-30",
+     "ymd": "20261030",
+     "label": "10/30",
+     "weekday": "금",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "진로활동"
+      },
+      {
+       "period": 2,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 3,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 4,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 5,
+       "subject": "자율·자치활동"
+      },
+      {
+       "period": 6,
+       "subject": "자율·자치활동"
+      }
+     ],
+     "estimated": true,
+     "meal": {
+      "items": [
+       "혼합잡곡밥+ (5)",
+       "배추아귀맑은국@ (5.6.9.13.18)",
+       "간장감자조림@ (5.6.13.18)",
+       "매운돼지갈비찜+ (2.5.6.10.12.13.16.18)",
+       "시금치고추장무침+ (5.6.13)",
+       "깍두기+ (9)",
+       "조각메론@"
+      ],
+      "cal": "686.0 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    }
+   ]
+  },
+  "2026-11-02": {
+   "week_start": "2026-11-02",
+   "week_end": "2026-11-06",
+   "days": [
+    {
+     "date": "2026-11-02",
+     "ymd": "20261102",
+     "label": "11/2",
+     "weekday": "월",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 2,
+       "subject": "미술"
+      },
+      {
+       "period": 3,
+       "subject": "통합과학2"
+      },
+      {
+       "period": 4,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 5,
+       "subject": "체육2"
+      }
+     ],
+     "estimated": false,
+     "meal": {
+      "items": [
+       "칼슘현미밥+",
+       "굴림만둣국@ (1.2.5.6.7.10.13.16.17.18)",
+       "청경채무침+",
+       "마파두부+ (5.6.10.12.13.18)",
+       "한우불고기+ (5.6.13.16)",
+       "배추김치+ (9)",
+       "(선택)요거꿀떡&딸기찰떡@"
+      ],
+      "cal": "775.2 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-11-03",
+     "ymd": "20261103",
+     "label": "11/3",
+     "weekday": "화",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "과학탐구실험2"
+      },
+      {
+       "period": 2,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 3,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 4,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 5,
+       "subject": "한문"
+      },
+      {
+       "period": 6,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 7,
+       "subject": "미술"
+      }
+     ],
+     "estimated": true,
+     "meal": {
+      "items": [
+       "귀리밥+",
+       "얼큰오리전골@ (2.5.6.9.10.13.15.16.17.18)",
+       "돈육김치찜+ (5.6.9.10.13.18)",
+       "취나물볶음+ (5.6)",
+       "잔멸치뮤즐리볶음+ (5.13)",
+       "백김치+ (9)",
+       "아망치(아이스망고치즈)@ (2.11.13)",
+       "쿠키약과@ (1.5.6)"
+      ],
+      "cal": "815.6 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-11-04",
+     "ymd": "20261104",
+     "label": "11/4",
+     "weekday": "수",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "한문"
+      },
+      {
+       "period": 2,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 3,
+       "subject": "한국사2"
+      },
+      {
+       "period": 4,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 5,
+       "subject": "미술"
+      },
+      {
+       "period": 6,
+       "subject": "통합과학2"
+      }
+     ],
+     "estimated": true,
+     "meal": {
+      "items": [
+       "칼슘흑미밥+",
+       "고사리육개장@ (3.5.6.10.16)",
+       "연근조림@ (5.6.13)",
+       "언양식불고기육전*파채무침(60)@ (1.5.6.13.16)",
+       "아귀가라아게*감귤타르소스@ (1.2.4.5.6.13)",
+       "깍두기+ (9)",
+       "제주랑과즙주스@ (13)"
+      ],
+      "cal": "600.4 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-11-05",
+     "ymd": "20261105",
+     "label": "11/5",
+     "weekday": "목",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 2,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 3,
+       "subject": "한국사2"
+      },
+      {
+       "period": 4,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 5,
+       "subject": "한문"
+      },
+      {
+       "period": 6,
+       "subject": "체육2"
+      },
+      {
+       "period": 7,
+       "subject": "통합과학2"
+      }
+     ],
+     "estimated": true,
+     "meal": {
+      "items": [
+       "칼슘보리밥+",
+       "전주식콩나물국밥+ (1.5.6.9.13.17)",
+       "야채코울슬로@ (1.2.5.6.13)",
+       "치즈불닭+ (2.5.6.12.13.15.16.18)",
+       "미역줄기볶음+",
+       "백김치+ (9)",
+       "공주밤마들렌@ (1.2.5.6)",
+       "골라먹는두유(오트몬드)@ (5)"
+      ],
+      "cal": "892.5 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-11-06",
+     "ymd": "20261106",
+     "label": "11/6",
+     "weekday": "금",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "진로활동"
+      },
+      {
+       "period": 2,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 3,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 4,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 5,
+       "subject": "자율·자치활동"
+      },
+      {
+       "period": 6,
+       "subject": "자율·자치활동"
+      }
+     ],
+     "estimated": true,
+     "meal": {
+      "items": [
+       "혼합잡곡밥+ (5)",
+       "몽글순두부찌개+ (5.6.9.10.13.16.17.18)",
+       "미니크림뽕@ (2.5.6.9.10.13.15.16.17.18)",
+       "이색나물무침(도라지*유채)@ (5.6)",
+       "웰링턴함바그@ (1.2.5.6.10.12.15.16)",
+       "배추김치+ (9)",
+       "오렌지(40)+"
+      ],
+      "cal": "840.4 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    }
+   ]
+  },
+  "2026-11-09": {
+   "week_start": "2026-11-09",
+   "week_end": "2026-11-13",
+   "days": [
+    {
+     "date": "2026-11-09",
+     "ymd": "20261109",
+     "label": "11/9",
+     "weekday": "월",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 2,
+       "subject": "미술"
+      },
+      {
+       "period": 3,
+       "subject": "통합과학2"
+      },
+      {
+       "period": 4,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 5,
+       "subject": "체육2"
+      }
+     ],
+     "estimated": false,
+     "meal": {
+      "items": [
+       "칼슘보리밥+",
+       "쇠고기미역국+ (5.6.16)",
+       "갓절임들기름막국수+ (3.5.6.9.13.16.18)",
+       "돈육고추장구이@ (5.6.10.12.13.18)",
+       "배추겉절이+ (9)",
+       "조리퐁케이크@ (1.2.5.6)",
+       "골라먹는우유(비타)@ (2)",
+       "쌈채&쌈장+ (5.6.13)"
+      ],
+      "cal": "869.4 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-11-10",
+     "ymd": "20261110",
+     "label": "11/10",
+     "weekday": "화",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "과학탐구실험2"
+      },
+      {
+       "period": 2,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 3,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 4,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 5,
+       "subject": "한문"
+      },
+      {
+       "period": 6,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 7,
+       "subject": "미술"
+      }
+     ],
+     "estimated": true,
+     "meal": {
+      "items": [
+       "(김자반*미니밥-자율) (5)",
+       "배추된장국+ (5.6)",
+       "까르보매콤떡볶이@ (1.2.5.6.10.12.13.15.16.18)",
+       "콥샐러드&랜치소스@ (1.2.5.6.12.13.15)",
+       "버터갈릭감자튀김(모듬)+ (1.2.5.6.13)",
+       "깍두기+ (9)",
+       "피크닉+ (13)"
+      ],
+      "cal": "733.6 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-11-11",
+     "ymd": "20261111",
+     "label": "11/11",
+     "weekday": "수",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "한문"
+      },
+      {
+       "period": 2,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 3,
+       "subject": "한국사2"
+      },
+      {
+       "period": 4,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 5,
+       "subject": "미술"
+      },
+      {
+       "period": 6,
+       "subject": "통합과학2"
+      }
+     ],
+     "estimated": true,
+     "meal": {
+      "items": [
+       "칼슘현미밥+",
+       "마크니커리+ (2.5.6.10.12.13.15.16.18)",
+       "석류드레싱샐러드+ (1.2.5.6.11.13)",
+       "오징어실채볶음@ (1.4.5.6.13.17.18)",
+       "목살바베큐스테이크@ (10.13)",
+       "배추김치+ (9)",
+       "미니스낵(선택)@ (1.6)"
+      ],
+      "cal": "1009.5 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-11-12",
+     "ymd": "20261112",
+     "label": "11/12",
+     "weekday": "목",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 2,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 3,
+       "subject": "한국사2"
+      },
+      {
+       "period": 4,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 5,
+       "subject": "한문"
+      },
+      {
+       "period": 6,
+       "subject": "체육2"
+      },
+      {
+       "period": 7,
+       "subject": "통합과학2"
+      }
+     ],
+     "estimated": true,
+     "meal": {
+      "items": [
+       "칼슘흑미밥+",
+       "해물누룽지탕+ (1.5.6.8.9.13.17.18)",
+       "마늘짜장오리불고기*무쌈@ (5.6.13.16.18)",
+       "참나물새콤무침 (13)",
+       "칠리스st두툼튀김바@ (1.2.5.6)",
+       "배추김치+ (9)",
+       "귤+"
+      ],
+      "cal": "770.9 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-11-13",
+     "ymd": "20261113",
+     "label": "11/13",
+     "weekday": "금",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "진로활동"
+      },
+      {
+       "period": 2,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 3,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 4,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 5,
+       "subject": "자율·자치활동"
+      },
+      {
+       "period": 6,
+       "subject": "자율·자치활동"
+      }
+     ],
+     "estimated": true,
+     "meal": {
+      "items": [
+       "돈육깍두기볶음밥@ (1.2.5.6.9.10.13.15.16.18)",
+       "곤약어묵국@ (1.2.5.6.7.9.13.18)",
+       "루꼴라잠봉샐러드@ (1.2.5.6.10.12.13.15.16)",
+       "새송이버섯구이@ (13)",
+       "오징어먹물피자&딥소스 (1.2.5.6.10.12.13)",
+       "배추김치+ (9)",
+       "음료(올바른)@ (2)"
+      ],
+      "cal": "752.0 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    }
+   ]
+  },
+  "2026-11-16": {
+   "week_start": "2026-11-16",
+   "week_end": "2026-11-20",
+   "days": [
+    {
+     "date": "2026-11-16",
+     "ymd": "20261116",
+     "label": "11/16",
+     "weekday": "월",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 2,
+       "subject": "미술"
+      },
+      {
+       "period": 3,
+       "subject": "통합과학2"
+      },
+      {
+       "period": 4,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 5,
+       "subject": "체육2"
+      }
+     ],
+     "estimated": false,
+     "meal": {
+      "items": [
+       "오므라이스&소스+ (1.2.5.6.10.12.13.15.16.18)",
+       "꽃게된장찌개@ (2.5.6.8.9.10.13.15.16.18)",
+       "시금치무침+ (5.6.13)",
+       "닭꼬치튀김(70)@ (1.5.6.9.13.15)",
+       "배추김치+ (9)",
+       "골라먹는우유(가나초코/푸벅바나나)@ (2)",
+       "수제찰보루빵@ (1.2.5.6)"
+      ],
+      "cal": "823.9 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-11-17",
+     "ymd": "20261117",
+     "label": "11/17",
+     "weekday": "화",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "과학탐구실험2"
+      },
+      {
+       "period": 2,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 3,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 4,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 5,
+       "subject": "한문"
+      },
+      {
+       "period": 6,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 7,
+       "subject": "미술"
+      }
+     ],
+     "estimated": true,
+     "meal": {
+      "items": [
+       "칼슘흑미밥+",
+       "한우국밥@ (5.6.13.16)",
+       "콩나물무침+ (5)",
+       "두가지맛새우(칠리/크림)@ (1.5.6.9.10.12.13.16.18)",
+       "찐만두(고기/김치)동+ (1.2.5.6.10.16)",
+       "석박지+ (9)",
+       "빼레레OO@ (1.2)"
+      ],
+      "cal": "816.9 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-11-18",
+     "ymd": "20261118",
+     "label": "11/18",
+     "weekday": "수",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "한문"
+      },
+      {
+       "period": 2,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 3,
+       "subject": "한국사2"
+      },
+      {
+       "period": 4,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 5,
+       "subject": "미술"
+      },
+      {
+       "period": 6,
+       "subject": "통합과학2"
+      }
+     ],
+     "estimated": true,
+     "meal": {
+      "items": [],
+      "cal": "",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-11-19",
+     "ymd": "20261119",
+     "label": "11/19",
+     "weekday": "목",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 2,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 3,
+       "subject": "한국사2"
+      },
+      {
+       "period": 4,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 5,
+       "subject": "한문"
+      },
+      {
+       "period": 6,
+       "subject": "체육2"
+      },
+      {
+       "period": 7,
+       "subject": "통합과학2"
+      }
+     ],
+     "estimated": true,
+     "meal": {
+      "items": [],
+      "cal": "",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-11-20",
+     "ymd": "20261120",
+     "label": "11/20",
+     "weekday": "금",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "진로활동"
+      },
+      {
+       "period": 2,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 3,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 4,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 5,
+       "subject": "자율·자치활동"
+      },
+      {
+       "period": 6,
+       "subject": "자율·자치활동"
+      }
+     ],
+     "estimated": true,
+     "meal": {
+      "items": [],
+      "cal": "",
+      "photo": null,
+      "photo_source": null
+     }
+    }
+   ]
+  },
+  "2026-11-23": {
+   "week_start": "2026-11-23",
+   "week_end": "2026-11-27",
+   "days": [
+    {
+     "date": "2026-11-23",
+     "ymd": "20261123",
+     "label": "11/23",
+     "weekday": "월",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 2,
+       "subject": "미술"
+      },
+      {
+       "period": 3,
+       "subject": "통합과학2"
+      },
+      {
+       "period": 4,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 5,
+       "subject": "체육2"
+      }
+     ],
+     "estimated": false,
+     "meal": {
+      "items": [
+       "곤드레나물밥&양념장+ (5.6.16)",
+       "다슬기수제비@ (5.6)",
+       "시오콘부숙주무침+ (5.6)",
+       "미니쪽갈비@ (5.6.10.12.13.18)",
+       "배추겉절이+ (9)",
+       "반건시@",
+       "조미김+"
+      ],
+      "cal": "773.8 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-11-24",
+     "ymd": "20261124",
+     "label": "11/24",
+     "weekday": "화",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "과학탐구실험2"
+      },
+      {
+       "period": 2,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 3,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 4,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 5,
+       "subject": "한문"
+      },
+      {
+       "period": 6,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 7,
+       "subject": "미술"
+      }
+     ],
+     "estimated": true,
+     "meal": {
+      "items": [
+       "혼합잡곡밥+ (5)",
+       "샤브샤브국@ (5.6.7.13.16.18)",
+       "단호박꿀찜@",
+       "해물콩나물찜+ (2.3.5.6.9.10.13.15.16.17.18)",
+       "함박스테이크*소스@ (1.2.5.6.10.12.13.15.16.18)",
+       "배추김치+ (9)",
+       "저당젤리(택1)@"
+      ],
+      "cal": "807.8 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-11-25",
+     "ymd": "20261125",
+     "label": "11/25",
+     "weekday": "수",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "한문"
+      },
+      {
+       "period": 2,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 3,
+       "subject": "한국사2"
+      },
+      {
+       "period": 4,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 5,
+       "subject": "미술"
+      },
+      {
+       "period": 6,
+       "subject": "통합과학2"
+      }
+     ],
+     "estimated": true,
+     "meal": {
+      "items": [
+       "보조밥+",
+       "베테랑칼국수+ (1.5.6.9.18)",
+       "로메인시저샐러드+ (1.2.5.6.10.12.13)",
+       "미나리어묵무침@ (1.5.6.13)",
+       "쇠고기퀘사디아+ (2.5.6.10.12.13.16)",
+       "배추겉절이+ (9)",
+       "말리랜덤음료@ (2)",
+       "꿀호두@ (14)"
+      ],
+      "cal": "993.3 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-11-26",
+     "ymd": "20261126",
+     "label": "11/26",
+     "weekday": "목",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 2,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 3,
+       "subject": "한국사2"
+      },
+      {
+       "period": 4,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 5,
+       "subject": "한문"
+      },
+      {
+       "period": 6,
+       "subject": "체육2"
+      },
+      {
+       "period": 7,
+       "subject": "통합과학2"
+      }
+     ],
+     "estimated": true,
+     "meal": {
+      "items": [
+       "칼슘보리밥+",
+       "부대찌개+ (1.2.5.6.9.10.13.15.16.17.18)",
+       "죽순들깨볶음@ (5.6)",
+       "가자미튀김(80)+ (5.6)",
+       "베이컨알감자구이@ (1.2.5.6.9.10.12.13.15.16.18)",
+       "석박지+ (9)",
+       "간장소스 (5.6.13)",
+       "시리얼요거트+ (2.5.6.11.13)"
+      ],
+      "cal": "800.1 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-11-27",
+     "ymd": "20261127",
+     "label": "11/27",
+     "weekday": "금",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "진로활동"
+      },
+      {
+       "period": 2,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 3,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 4,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 5,
+       "subject": "자율·자치활동"
+      },
+      {
+       "period": 6,
+       "subject": "자율·자치활동"
+      }
+     ],
+     "estimated": true,
+     "meal": {
+      "items": [
+       "귀리밥+",
+       "된장찌개 (5.6.9.18)",
+       "보쌈*마늘족발*쌈장@ (5.6.10.12.13)",
+       "김자반볶음 (5)",
+       "배추겉절이+ (9)",
+       "생과일(파인애플)+",
+       "알배기*로메인*쌈장@ (5.6.13)"
+      ],
+      "cal": "575.7 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    }
+   ]
+  },
+  "2026-11-30": {
+   "week_start": "2026-11-30",
+   "week_end": "2026-12-04",
+   "days": [
+    {
+     "date": "2026-11-30",
+     "ymd": "20261130",
+     "label": "11/30",
+     "weekday": "월",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 2,
+       "subject": "미술"
+      },
+      {
+       "period": 3,
+       "subject": "통합과학2"
+      },
+      {
+       "period": 4,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 5,
+       "subject": "체육2"
+      },
+      {
+       "period": 6,
+       "subject": "한국사2"
+      }
+     ],
+     "estimated": false,
+     "meal": {
+      "items": [
+       "칼슘보리밥+",
+       "파개장(가운)@ (1.2.5.6.9.10.13.15.16.17.18)",
+       "브로콜리땅콩무침(자율)+ (1.4.5.6.8.10.13)",
+       "갈릭연어스테이크@ (1.2.5.6.12.13.18)",
+       "햄달걀말이*케찹@ (1.2.5.6.10.12.13.15.16)",
+       "배추김치+ (9)",
+       "백O당아이스(선택)@ (1.2.5)"
+      ],
+      "cal": "654.6 Kcal",
+      "photo": "data/photos/2026-11-30.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_8db92b9a-ae5d-4b53-b693-be8348560d121796009491486.jpg"
+     }
+    },
+    {
+     "date": "2026-12-01",
+     "ymd": "20261201",
+     "label": "12/1",
+     "weekday": "화",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "과학탐구실험2"
+      },
+      {
+       "period": 2,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 3,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 4,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 5,
+       "subject": "한문"
+      },
+      {
+       "period": 6,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 7,
+       "subject": "미술"
+      }
+     ],
+     "estimated": false,
+     "meal": {
+      "items": [
+       "혼합잡곡밥+ (5)",
+       "쇠고기미역국+ (5.6.16)",
+       "직화불고기@ (2.5.6.10.13.16.18)",
+       "게살치즈그라탕@ (1.2.5.6.8.12.13)",
+       "배추겉절이+ (9)",
+       "골라먹는우유(참맛)+ (2)",
+       "초코칩트위스트@ (1.2.4.5.6)",
+       "쌈채&쌈장+ (5.6.13)"
+      ],
+      "cal": "634.9 Kcal",
+      "photo": "data/photos/2026-12-01.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_d6ce693e-0ac7-452d-b473-731027f41de91796104870367.jpg"
+     }
+    },
+    {
+     "date": "2026-12-02",
+     "ymd": "20261202",
+     "label": "12/2",
+     "weekday": "수",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "한문"
+      },
+      {
+       "period": 2,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 3,
+       "subject": "한국사2"
+      },
+      {
+       "period": 4,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 5,
+       "subject": "미술"
+      },
+      {
+       "period": 6,
+       "subject": "통합과학2"
+      }
+     ],
+     "estimated": false,
+     "meal": {
+      "items": [
+       "치킨마요덮밥(따로배식) (1.5.6.13.15)",
+       "매콤우동국+ (1.2.5.6.7.9.13.18)",
+       "리코타단감샐러드@ (2.5.6.12.13)",
+       "들기름김치볶음@ (5.6.9.13)",
+       "소떡꼬치*소스@ (5.6.12.13)",
+       "깍두기+ (9)",
+       "후O쉬업(랜덤)+ (13)"
+      ],
+      "cal": "737.9 Kcal",
+      "photo": "data/photos/2026-12-02.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_cd219ec2-b449-40d8-a897-12e2f90faa711796198423277.jpg"
+     }
+    },
+    {
+     "date": "2026-12-03",
+     "ymd": "20261203",
+     "label": "12/3",
+     "weekday": "목",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 2,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 3,
+       "subject": "한국사2"
+      },
+      {
+       "period": 4,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 5,
+       "subject": "한문"
+      },
+      {
+       "period": 6,
+       "subject": "체육2"
+      },
+      {
+       "period": 7,
+       "subject": "통합과학2"
+      }
+     ],
+     "estimated": false,
+     "meal": {
+      "items": [
+       "귀리밥+",
+       "콩비지찌개+ (5.6.9.10.13.16)",
+       "양념순두부@ (5.6.12.13.18)",
+       "오리훈제포케샐러드@ (1.2.5.6.12.13)",
+       "오이김치+ (9)",
+       "랜덤두유(미숫/검은콩)@ (5)",
+       "계란빵@ (1.2.5.6)"
+      ],
+      "cal": "751.9 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-12-04",
+     "ymd": "20261204",
+     "label": "12/4",
+     "weekday": "금",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "진로활동"
+      },
+      {
+       "period": 2,
+       "subject": "통합과학2"
+      },
+      {
+       "period": 3,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 4,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 5,
+       "subject": "자율·자치활동"
+      },
+      {
+       "period": 6,
+       "subject": "자율·자치활동"
+      }
+     ],
+     "estimated": false,
+     "meal": {
+      "items": [
+       "칼슘흑미밥+",
+       "샤브샤브국@ (5.6.7.13.16.18)",
+       "해물볶음우동(부식)+ (5.6.9.10.12.13.17.18)",
+       "그린빈양배추볶음@ (2.5.6.10.13.18)",
+       "삼원떡갈비*야채무침@ (5.6.10.13.15.16.18)",
+       "배추김치+ (9)",
+       "음료(비피더스)+ (13)"
+      ],
+      "cal": "587.3 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    }
+   ]
+  },
+  "2026-12-07": {
+   "week_start": "2026-12-07",
+   "week_end": "2026-12-11",
+   "days": [
+    {
+     "date": "2026-12-07",
+     "ymd": "20261207",
+     "label": "12/7",
+     "weekday": "월",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 2,
+       "subject": "미술"
+      },
+      {
+       "period": 3,
+       "subject": "통합과학2"
+      },
+      {
+       "period": 4,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 5,
+       "subject": "체육2"
+      },
+      {
+       "period": 6,
+       "subject": "한국사2"
+      }
+     ],
+     "estimated": false,
+     "meal": {
+      "items": [
+       "혼합잡곡밥+ (5)",
+       "돼지김치짜글이+ (1.2.5.6.9.10.13.15.16)",
+       "달걀찜+ (1.9)",
+       "흑임자연근무침@ (1.2.5.13)",
+       "건파래볶음+ (5.13)",
+       "동치미 (9)",
+       "느린식혜@ (1.5.6)",
+       "과일찹쌀떡@ (1.2.5.6)"
+      ],
+      "cal": "674.6 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-12-08",
+     "ymd": "20261208",
+     "label": "12/8",
+     "weekday": "화",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "과학탐구실험2"
+      },
+      {
+       "period": 2,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 3,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 4,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 5,
+       "subject": "한문"
+      },
+      {
+       "period": 6,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 7,
+       "subject": "미술"
+      }
+     ],
+     "estimated": false,
+     "meal": {
+      "items": [
+       "귀리밥+",
+       "백짬뽕국(가운)@ (5.6.9.10.13.17.18)",
+       "청양풍쭈꾸미닭갈비@ (5.6.12.13.15)",
+       "두가지맛딤섬 (1.5.6.8.9.10.16)",
+       "배추대파구이@ (2.5.13)",
+       "깍두기+ (9)",
+       "연시1/2+"
+      ],
+      "cal": "733.0 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-12-09",
+     "ymd": "20261209",
+     "label": "12/9",
+     "weekday": "수",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "한문"
+      },
+      {
+       "period": 2,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 3,
+       "subject": "한국사2"
+      },
+      {
+       "period": 4,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 5,
+       "subject": "미술"
+      },
+      {
+       "period": 6,
+       "subject": "통합과학2"
+      }
+     ],
+     "estimated": false,
+     "meal": {
+      "items": [
+       "보조밥+",
+       "점보유부초밥@ (1.2.5.6.9.10.13.16.18)",
+       "쇠고기쌀국수+ (5.6.9.13.16.18)",
+       "더덕부추무침@ (13)",
+       "야채춘권*스위트칠리+ (1.5.6.9.10.12.13)",
+       "배추겉절이+ (9)",
+       "음료(카프리썬) (13)"
+      ],
+      "cal": "635.9 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-12-10",
+     "ymd": "20261210",
+     "label": "12/10",
+     "weekday": "목",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 2,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 3,
+       "subject": "한국사2"
+      },
+      {
+       "period": 4,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 5,
+       "subject": "한문"
+      },
+      {
+       "period": 6,
+       "subject": "체육2"
+      },
+      {
+       "period": 7,
+       "subject": "통합과학2"
+      }
+     ],
+     "estimated": false,
+     "meal": {
+      "items": [
+       "칼슘현미밥+",
+       "누룽지닭곰탕@ (2.5.6.13.15.16)",
+       "한입동파육조림+ (5.6.10.13.18)",
+       "봄동유자샐러드+ (13)",
+       "제천식빨간어묵@ (1.5.6.12.13.18)",
+       "석박지+ (9)",
+       "포도믹스@"
+      ],
+      "cal": "569.5 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "ymd": "20261211",
+     "label": "12/11",
+     "weekday": "금",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "진로활동"
+      },
+      {
+       "period": 2,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 3,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 4,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 5,
+       "subject": "자율·자치활동"
+      },
+      {
+       "period": 6,
+       "subject": "자율·자치활동"
+      }
+     ],
+     "estimated": false,
+     "meal": {
+      "items": [
+       "칼슘보리밥+",
+       "하이라이스+ (1.2.5.6.10.12.16)",
+       "오이명란마요무침@ (1.5)",
+       "청포묵김무침+ (5.6.13)",
+       "등심돈까스&소스(비스)@ (1.2.5.6.10.12.13.16.18)",
+       "배추김치+ (9)",
+       "음료(올바른)@ (2)"
+      ],
+      "cal": "412.9 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    }
+   ]
+  },
+  "2026-12-14": {
+   "week_start": "2026-12-14",
+   "week_end": "2026-12-18",
+   "days": [
+    {
+     "date": "2026-12-14",
+     "ymd": "20261214",
+     "label": "12/14",
+     "weekday": "월",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "진로활동"
+      },
+      {
+       "period": 2,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 3,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 4,
+       "subject": "진로활동"
+      }
+     ],
+     "estimated": false,
+     "meal": {
+      "items": [
+       "귀리밥+",
+       "맑은홍합탕+ (18)",
+       "유채나물고추장무침+ (5.6.13)",
+       "양념뼈구이@ (1.5.6.10.12.13.18)",
+       "옥수수콘치즈구이+ (1.2.5.6.8.13)",
+       "배추김치+ (9)",
+       "오렌지(40)+"
+      ],
+      "cal": "429.9 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "ymd": "20261215",
+     "label": "12/15",
+     "weekday": "화",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 2,
+       "subject": "한문"
+      },
+      {
+       "period": 3,
+       "subject": "체육2"
+      },
+      {
+       "period": 4,
+       "subject": "통합과학2"
+      }
+     ],
+     "estimated": false,
+     "meal": {
+      "items": [
+       "칼슘보리밥+",
+       "명란두부찌개+ (1.5)",
+       "바질크림떡볶이+ (1.2.5.6.9.10.13.15.16.18)",
+       "치킨가라아게*소스@ (1.2.5.6.12.13.15.18)",
+       "깍두기+ (9)",
+       "딸기드레싱샐러드+ (1.2.5.6.11.13)",
+       "골라먹는음료(제로당@) (2.11)"
+      ],
+      "cal": "596.2 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-12-16",
+     "ymd": "20261216",
+     "label": "12/16",
+     "weekday": "수",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "체육2"
+      },
+      {
+       "period": 2,
+       "subject": "한국사2"
+      },
+      {
+       "period": 3,
+       "subject": "미술"
+      },
+      {
+       "period": 4,
+       "subject": "통합과학2"
+      }
+     ],
+     "estimated": false,
+     "meal": {
+      "items": [
+       "보조밥+",
+       "돈코츠라멘+ (5.6.10.12.13.15.16.18)",
+       "샤인방토마리네이드+ (1.2.5.6.12.13)",
+       "단무지무침+ (13)",
+       "코코넛왕새우*곁들임소스@ (1.2.5.6.9.10.13.16)",
+       "배추겉절이+ (9)",
+       "요구르트(하이)+ (2)"
+      ],
+      "cal": "448.0 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-12-17",
+     "ymd": "20261217",
+     "label": "12/17",
+     "weekday": "목",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "한국사2"
+      },
+      {
+       "period": 2,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 3,
+       "subject": "한문"
+      },
+      {
+       "period": 4,
+       "subject": "체육2"
+      }
+     ],
+     "estimated": false,
+     "meal": {
+      "items": [
+       "문어솥밥@ (5.6)",
+       "부추양념장+ (5.6.13)",
+       "청국장찌개@ (5.6.9.10)",
+       "느타리애호박볶음+ (5.9)",
+       "함박스테이크*소스@ (1.2.5.6.10.12.13.15.16.18)",
+       "배추김치+ (9)",
+       "저당요거트아이스(선택1)@ (1.2.5)"
+      ],
+      "cal": "804.2 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-12-18",
+     "ymd": "20261218",
+     "label": "12/18",
+     "weekday": "금",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "통합과학2"
+      },
+      {
+       "period": 2,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 3,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 4,
+       "subject": "진로활동"
+      }
+     ],
+     "estimated": false,
+     "meal": {
+      "items": [],
+      "cal": "",
+      "photo": null,
+      "photo_source": null
+     }
+    }
+   ]
+  }
+ }
+}
