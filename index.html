@@ -280,17 +280,19 @@
     @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
 
     footer {
-      margin: 18px auto 0;
+      margin: 28px auto 8px;
+      padding: 4px 4px 0;
       max-width: 980px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 12px;
       font-size: 11.5px;
       color: var(--muted);
       flex-wrap: wrap;
     }
     footer .meta { display: flex; align-items: center; gap: 6px; }
+    footer .actions { display: flex; align-items: center; gap: 6px; }
     footer button {
       font-family: inherit;
       font-size: 11.5px;
@@ -299,7 +301,8 @@
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 999px;
-      padding: 6px 11px;
+      padding: 7px 12px;
+      box-shadow: var(--shadow);
       cursor: pointer;
     }
     footer button:hover { color: var(--text); }
