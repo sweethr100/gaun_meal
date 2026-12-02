@@ -405,12 +405,19 @@ def main() -> int:
     print(f"사진 후보 {len(photo_cache)}장 (확인한 주 {len(anchors)}개)")
 
     weeks: dict[str, dict] = {}
+    for key, week in prev_weeks.items():
+        # 너무 오래된 주(26주 넘게 지난 것)는 버려 파일이 계속 커지지 않게 한다
+        try:
+            if parse_ymd(key) < current_monday - timedelta(weeks=26):
+                continue
+        except Exception:
+            continue
+        weeks[key] = week
     for offset in range(-back, ahead + 1):
         m = current_monday + timedelta(weeks=offset)
         key = m.strftime("%Y-%m-%d")
         if offset < 0 and key in prev_weeks:
-            weeks[key] = prev_weeks[key]  # 지난 주는 다시 부르지 않는다
-            continue
+            continue  # 지난 주는 다시 부르지 않는다
         print(f"- {key} 주 수집")
         weeks[key] = build_week(m, photo_cache)
         time.sleep(0.2)
@@ -432,10 +439,21 @@ def main() -> int:
 
     new_text = json.dumps(payload, ensure_ascii=False, indent=1)
     old_text = ""
+    old_payload = {}
     if os.path.exists(JSON_PATH):
         with open(JSON_PATH, encoding="utf-8") as f:
             old_text = f.read()
-    changed = new_text != old_text
+        try:
+            old_payload = json.loads(old_text)
+        except Exception:
+            old_payload = {}
+
+    # generated_at 만 달라진 경우는 변경으로 치지 않는다(30분마다 빈 커밋이 쌓이지 않게).
+    def _strip(obj: dict) -> str:
+        copy = {k: v for k, v in obj.items() if k != "generated_at"}
+        return json.dumps(copy, ensure_ascii=False, sort_keys=True)
+
+    changed = _strip(payload) != _strip(old_payload)
     if changed:
         with open(JSON_PATH, "w", encoding="utf-8") as f:
             f.write(new_text)

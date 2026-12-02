@@ -1,7 +1,7 @@
 {
  "school": "가운고등학교",
  "grade_class": "1학년 3반",
- "generated_at": "2026-12-02T21:51:37+09:00",
+ "generated_at": "2026-12-02T21:55:09+09:00",
  "today": "2026-12-02",
  "current_week": "2026-11-30",
  "week_starts": [
@@ -46,6 +46,10 @@
       {
        "period": 5,
        "subject": "체육2"
+      },
+      {
+       "period": 6,
+       "subject": "한국사2"
       }
      ],
      "estimated": false,
@@ -100,7 +104,7 @@
        "subject": "미술"
       }
      ],
-     "estimated": true,
+     "estimated": false,
      "meal": {
       "items": [
        "칼슘흑미밥+",
@@ -148,7 +152,7 @@
        "subject": "통합과학2"
       }
      ],
-     "estimated": true,
+     "estimated": false,
      "meal": {
       "items": [
        "두가지맛김밥@ (1.2.5.6.10)",
@@ -199,7 +203,7 @@
        "subject": "통합과학2"
       }
      ],
-     "estimated": true,
+     "estimated": false,
      "meal": {
       "items": [
        "김가루*귀리밥*고추참치@ (1.5.6.13)",
@@ -222,19 +226,19 @@
      "timetable": [
       {
        "period": 1,
-       "subject": "진로활동"
+       "subject": "자율·자치활동"
       },
       {
        "period": 2,
-       "subject": "공통수학2"
+       "subject": "자율·자치활동"
       },
       {
        "period": 3,
-       "subject": "공통국어2"
+       "subject": "자율·자치활동"
       },
       {
        "period": 4,
-       "subject": "통합사회2"
+       "subject": "자율·자치활동"
       },
       {
        "period": 5,
@@ -245,7 +249,7 @@
        "subject": "자율·자치활동"
       }
      ],
-     "estimated": true,
+     "estimated": false,
      "meal": {
       "items": [
        "해물빠에야@ (2.5.6.9.10.12.13.16.17.18)",
@@ -292,6 +296,10 @@
       },
       {
        "period": 5,
+       "subject": "한국사2"
+      },
+      {
+       "period": 6,
        "subject": "한국사2"
       }
      ],
@@ -346,7 +354,7 @@
        "subject": "미술"
       }
      ],
-     "estimated": true,
+     "estimated": false,
      "meal": {
       "items": [
        "귀리밥+",
@@ -393,7 +401,7 @@
        "subject": "통합과학2"
       }
      ],
-     "estimated": true,
+     "estimated": false,
      "meal": {
       "items": [
        "짜장밥+ (2.5.6.10.13.16)",
@@ -444,7 +452,7 @@
        "subject": "통합과학2"
       }
      ],
-     "estimated": true,
+     "estimated": false,
      "meal": {
       "items": [
        "비벼진비빔밥*참기름(소포장)@ (5.6.13.16)",
@@ -490,7 +498,7 @@
        "subject": "자율·자치활동"
       }
      ],
-     "estimated": true,
+     "estimated": false,
      "meal": {
       "items": [
        "혼합잡곡밥+ (5)",
@@ -537,6 +545,10 @@
       {
        "period": 5,
        "subject": "체육2"
+      },
+      {
+       "period": 6,
+       "subject": "한국사2"
       }
      ],
      "estimated": false,
@@ -590,7 +602,7 @@
        "subject": "미술"
       }
      ],
-     "estimated": true,
+     "estimated": false,
      "meal": {
       "items": [
        "귀리밥+",
@@ -638,7 +650,7 @@
        "subject": "통합과학2"
       }
      ],
-     "estimated": true,
+     "estimated": false,
      "meal": {
       "items": [
        "칼슘흑미밥+",
@@ -689,7 +701,7 @@
        "subject": "통합과학2"
       }
      ],
-     "estimated": true,
+     "estimated": false,
      "meal": {
       "items": [
        "칼슘보리밥+",
@@ -737,7 +749,7 @@
        "subject": "자율·자치활동"
       }
      ],
-     "estimated": true,
+     "estimated": false,
      "meal": {
       "items": [
        "혼합잡곡밥+ (5)",
@@ -784,6 +796,10 @@
       {
        "period": 5,
        "subject": "체육2"
+      },
+      {
+       "period": 6,
+       "subject": "한국사2"
       }
      ],
      "estimated": false,
@@ -838,7 +854,7 @@
        "subject": "미술"
       }
      ],
-     "estimated": true,
+     "estimated": false,
      "meal": {
       "items": [
        "(김자반*미니밥-자율) (5)",
@@ -885,7 +901,7 @@
        "subject": "통합과학2"
       }
      ],
-     "estimated": true,
+     "estimated": false,
      "meal": {
       "items": [
        "칼슘현미밥+",
@@ -936,7 +952,7 @@
        "subject": "통합과학2"
       }
      ],
-     "estimated": true,
+     "estimated": false,
      "meal": {
       "items": [
        "칼슘흑미밥+",
@@ -983,7 +999,7 @@
        "subject": "자율·자치활동"
       }
      ],
-     "estimated": true,
+     "estimated": false,
      "meal": {
       "items": [
        "돈육깍두기볶음밥@ (1.2.5.6.9.10.13.15.16.18)",
@@ -1030,6 +1046,10 @@
       {
        "period": 5,
        "subject": "체육2"
+      },
+      {
+       "period": 6,
+       "subject": "한국사2"
       }
      ],
      "estimated": false,
@@ -1083,7 +1103,7 @@
        "subject": "미술"
       }
      ],
-     "estimated": true,
+     "estimated": false,
      "meal": {
       "items": [
        "칼슘흑미밥+",
@@ -1107,30 +1127,10 @@
      "timetable": [
       {
        "period": 1,
-       "subject": "한문"
-      },
-      {
-       "period": 2,
-       "subject": "공통영어2"
-      },
-      {
-       "period": 3,
-       "subject": "한국사2"
-      },
-      {
-       "period": 4,
-       "subject": "공통수학2"
-      },
-      {
-       "period": 5,
-       "subject": "미술"
-      },
-      {
-       "period": 6,
-       "subject": "통합과학2"
+       "subject": "자율·자치활동"
       }
      ],
-     "estimated": true,
+     "estimated": false,
      "meal": {
       "items": [],
       "cal": "",
@@ -1146,23 +1146,23 @@
      "timetable": [
       {
        "period": 1,
-       "subject": "통합사회2"
+       "subject": "대학수학능력시험일"
       },
       {
        "period": 2,
-       "subject": "공통영어2"
+       "subject": "대학수학능력시험일"
       },
       {
        "period": 3,
-       "subject": "한국사2"
+       "subject": "대학수학능력시험일"
       },
       {
        "period": 4,
-       "subject": "공통국어2"
+       "subject": "대학수학능력시험일"
       },
       {
        "period": 5,
-       "subject": "한문"
+       "subject": "대학수학능력시험일"
       },
       {
        "period": 6,
@@ -1173,7 +1173,7 @@
        "subject": "통합과학2"
       }
      ],
-     "estimated": true,
+     "estimated": false,
      "meal": {
       "items": [],
       "cal": "",
@@ -1189,30 +1189,30 @@
      "timetable": [
       {
        "period": 1,
-       "subject": "진로활동"
+       "subject": "재량휴업일"
       },
       {
        "period": 2,
-       "subject": "공통수학2"
+       "subject": "재량휴업일"
       },
       {
        "period": 3,
-       "subject": "공통국어2"
+       "subject": "재량휴업일"
       },
       {
        "period": 4,
-       "subject": "통합사회2"
+       "subject": "재량휴업일"
       },
       {
        "period": 5,
-       "subject": "자율·자치활동"
+       "subject": "재량휴업일"
       },
       {
        "period": 6,
        "subject": "자율·자치활동"
       }
      ],
-     "estimated": true,
+     "estimated": false,
      "meal": {
       "items": [],
       "cal": "",
