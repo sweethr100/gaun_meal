@@ -114,9 +114,42 @@ def _neis_rows(url: str, params: dict) -> list[dict]:
     return rows
 
 
+MOGYO_TT = "https://mogyo.kr/schools/J10/7530974-%EA%B0%80%EC%9A%B4%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90/timetable"
+
+
+def _mogyo_timetable_day(d: date, class_nm: str) -> list[dict]:
+    """mogyo.kr에서 하루치 전체 교시(1~7교시)를 가져온다."""
+    ymd = d.strftime("%Y%m%d")
+    try:
+        r = SESSION.get(
+            MOGYO_TT,
+            params={"tt_date": ymd, "tt_grade": GRADE, "tt_class": class_nm},
+            timeout=12,
+        )
+        if r.status_code != 200:
+            return []
+        periods: dict[int, str] = {}
+        for tr in re.findall(r"<tr[^>]*>.*?</tr>", r.text, re.S):
+            cells = [
+                re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", c)).strip()
+                for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, re.S)
+            ]
+            if len(cells) >= 2 and cells[0].isdigit():
+                p = int(cells[0])
+                subj = cells[1]
+                if 1 <= p <= 8 and subj:
+                    periods[p] = subj
+        return [{"period": p, "subject": s} for p, s in sorted(periods.items())]
+    except Exception:
+        return []
+
+
 def fetch_timetable_day(d: date, class_nm: str = DEFAULT_CLASS) -> list[dict]:
-    """하루치 시간표 (특정 반). NEIS OpenAPI는 응답을 한 번에 5행까지만 주므로
-    (pSize·pIndex를 줘도 5행 고정) 3반의 경우 6·7교시를 예비 시간표로 보탠다."""
+    """하루치 시간표 (특정 반). mogyo.kr에서 전체 교시를 우선 조회하고, 실패 시 NEIS OpenAPI로 보완."""
+    mogyo_items = _mogyo_timetable_day(d, class_nm)
+    if mogyo_items:
+        return mogyo_items
+
     ymd = d.strftime("%Y%m%d")
     rows = _neis_rows(
         NEIS_TT,
