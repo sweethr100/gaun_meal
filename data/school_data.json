@@ -15,9 +15,9 @@
   "11"
  ],
  "default_class": "3",
- "generated_at": "2026-12-04T22:45:42+09:00",
- "today": "2026-12-04",
- "current_week": "2026-11-30",
+ "generated_at": "2026-12-07T19:51:38+09:00",
+ "today": "2026-12-07",
+ "current_week": "2026-12-07",
  "week_starts": [
   "2026-10-19",
   "2026-10-26",
@@ -27,9 +27,10 @@
   "2026-11-23",
   "2026-11-30",
   "2026-12-07",
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-21"
  ],
- "photo_days": 32,
+ "photo_days": 33,
  "weeks": {
   "2026-10-19": {
    "week_start": "2026-10-19",
@@ -3569,8 +3570,8 @@
        "과일찹쌀떡@ (1.2.5.6)"
       ],
       "cal": "571.0 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-12-07.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_3186d6d8-799d-422b-b4f0-4e22d5c891b41796621136338.jpg"
      }
     },
     {
@@ -6191,6 +6192,1779 @@
        {
         "period": 4,
         "subject": "공통국어2"
+       }
+      ]
+     },
+     "estimated": false,
+     "meal": {
+      "items": [],
+      "cal": "",
+      "photo": null,
+      "photo_source": null
+     }
+    }
+   ]
+  },
+  "2026-12-21": {
+   "week_start": "2026-12-21",
+   "week_end": "2026-12-25",
+   "days": [
+    {
+     "date": "2026-12-21",
+     "ymd": "20261221",
+     "label": "12/21",
+     "weekday": "월",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 2,
+       "subject": "미술"
+      },
+      {
+       "period": 3,
+       "subject": "통합과학2"
+      },
+      {
+       "period": 4,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 5,
+       "subject": "체육2"
+      },
+      {
+       "period": 6,
+       "subject": "한국사2"
+      }
+     ],
+     "timetables": {
+      "1": [
+       {
+        "period": 1,
+        "subject": "한문"
+       },
+       {
+        "period": 2,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 3,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 4,
+        "subject": "미술"
+       },
+       {
+        "period": 5,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 6,
+        "subject": "공통국어2"
+       }
+      ],
+      "2": [
+       {
+        "period": 1,
+        "subject": "한국사2"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "한문"
+       },
+       {
+        "period": 4,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 5,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 6,
+        "subject": "통합사회2"
+       }
+      ],
+      "3": [
+       {
+        "period": 1,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 2,
+        "subject": "미술"
+       },
+       {
+        "period": 3,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 5,
+        "subject": "체육2"
+       },
+       {
+        "period": 6,
+        "subject": "한국사2"
+       }
+      ],
+      "4": [
+       {
+        "period": 1,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 2,
+        "subject": "체육2"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "미술"
+       },
+       {
+        "period": 5,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 6,
+        "subject": "한국사2"
+       }
+      ],
+      "5": [
+       {
+        "period": 1,
+        "subject": "과학탐구실험2"
+       },
+       {
+        "period": 2,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "한문"
+       },
+       {
+        "period": 5,
+        "subject": "한국사2"
+       },
+       {
+        "period": 6,
+        "subject": "체육2"
+       }
+      ],
+      "6": [
+       {
+        "period": 1,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 4,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 5,
+        "subject": "음악"
+       },
+       {
+        "period": 6,
+        "subject": "진로활동"
+       }
+      ],
+      "7": [
+       {
+        "period": 1,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 4,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 5,
+        "subject": "진로활동"
+       },
+       {
+        "period": 6,
+        "subject": "공통수학2"
+       }
+      ],
+      "8": [
+       {
+        "period": 1,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "음악"
+       },
+       {
+        "period": 4,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 5,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 6,
+        "subject": "통합과학2"
+       }
+      ],
+      "9": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 3,
+        "subject": "한국사2"
+       },
+       {
+        "period": 4,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 5,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 6,
+        "subject": "음악"
+       }
+      ],
+      "10": [
+       {
+        "period": 1,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 5,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 6,
+        "subject": "한국사2"
+       }
+      ],
+      "11": [
+       {
+        "period": 1,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 2,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 3,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 4,
+        "subject": "한국사2"
+       },
+       {
+        "period": 5,
+        "subject": "체육2"
+       },
+       {
+        "period": 6,
+        "subject": "공통영어2"
+       }
+      ]
+     },
+     "estimated": false,
+     "meal": {
+      "items": [
+       "칼슘보리밥+",
+       "능이오리곰탕@ (5.6.9.13.15.16)",
+       "매운돼지갈비찜+ (2.5.6.10.12.13.16.18)",
+       "쑥갓두부무침@ (5.6.18)",
+       "어묵볶음+ (1.5.6.13)",
+       "배추김치+ (9)",
+       "생과일(골드파인애플)@"
+      ],
+      "cal": "685.4 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "ymd": "20261222",
+     "label": "12/22",
+     "weekday": "화",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "과학탐구실험2"
+      },
+      {
+       "period": 2,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 3,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 4,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 5,
+       "subject": "한문"
+      },
+      {
+       "period": 6,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 7,
+       "subject": "미술"
+      }
+     ],
+     "timetables": {
+      "1": [
+       {
+        "period": 1,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 2,
+        "subject": "한문"
+       },
+       {
+        "period": 3,
+        "subject": "체육2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 5,
+        "subject": "한국사2"
+       },
+       {
+        "period": 6,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 7,
+        "subject": "과학탐구실험2"
+       }
+      ],
+      "2": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "과학탐구실험2"
+       },
+       {
+        "period": 4,
+        "subject": "한문"
+       },
+       {
+        "period": 5,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 6,
+        "subject": "체육2"
+       },
+       {
+        "period": 7,
+        "subject": "미술"
+       }
+      ],
+      "3": [
+       {
+        "period": 1,
+        "subject": "과학탐구실험2"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 4,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 5,
+        "subject": "한문"
+       },
+       {
+        "period": 6,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 7,
+        "subject": "미술"
+       }
+      ],
+      "4": [
+       {
+        "period": 1,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 2,
+        "subject": "체육2"
+       },
+       {
+        "period": 3,
+        "subject": "진로활동"
+       },
+       {
+        "period": 4,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 5,
+        "subject": "과학탐구실험2"
+       },
+       {
+        "period": 6,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 7,
+        "subject": "한문"
+       }
+      ],
+      "5": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "한국사2"
+       },
+       {
+        "period": 5,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 6,
+        "subject": "미술"
+       },
+       {
+        "period": 7,
+        "subject": "통합사회2"
+       }
+      ],
+      "6": [
+       {
+        "period": 1,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 2,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 5,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 6,
+        "subject": "체육2"
+       },
+       {
+        "period": 7,
+        "subject": "한국사2"
+       }
+      ],
+      "7": [
+       {
+        "period": 1,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "음악"
+       },
+       {
+        "period": 4,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 5,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 6,
+        "subject": "한국사2"
+       },
+       {
+        "period": 7,
+        "subject": "통합과학2"
+       }
+      ],
+      "8": [
+       {
+        "period": 1,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 2,
+        "subject": "음악"
+       },
+       {
+        "period": 3,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 4,
+        "subject": "한국사2"
+       },
+       {
+        "period": 5,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 6,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 7,
+        "subject": "체육2"
+       }
+      ],
+      "9": [
+       {
+        "period": 1,
+        "subject": "진로활동"
+       },
+       {
+        "period": 2,
+        "subject": "한국사2"
+       },
+       {
+        "period": 3,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 4,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 5,
+        "subject": "음악"
+       },
+       {
+        "period": 6,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 7,
+        "subject": "소프트웨어와 생활"
+       }
+      ],
+      "10": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "체육2"
+       },
+       {
+        "period": 4,
+        "subject": "진로활동"
+       },
+       {
+        "period": 5,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 6,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 7,
+        "subject": "음악"
+       }
+      ],
+      "11": [
+       {
+        "period": 1,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 2,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 5,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 6,
+        "subject": "음악"
+       },
+       {
+        "period": 7,
+        "subject": "통합과학2"
+       }
+      ]
+     },
+     "estimated": false,
+     "meal": {
+      "items": [
+       "비벼진비빔밥*참기름(소포장)@ (6.13.16.5)",
+       "된장찌개 (5.6.9.18)",
+       "민찌메추리알곤약장조림@ (1.2.5.6.13.16.18)",
+       "해초문어샐러드@ (13)",
+       "배추겉절이+ (9)",
+       "갈은배주스+ (13)",
+       "매실음료+ (13)",
+       "(동지)한입팥호빵@ (1.2.5.6)"
+      ],
+      "cal": "767.7 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "ymd": "20261223",
+     "label": "12/23",
+     "weekday": "수",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "한문"
+      },
+      {
+       "period": 2,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 3,
+       "subject": "한국사2"
+      },
+      {
+       "period": 4,
+       "subject": "공통수학2"
+      },
+      {
+       "period": 5,
+       "subject": "미술"
+      },
+      {
+       "period": 6,
+       "subject": "통합과학2"
+      }
+     ],
+     "timetables": {
+      "1": [
+       {
+        "period": 1,
+        "subject": "진로활동"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 4,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 5,
+        "subject": "미술"
+       },
+       {
+        "period": 6,
+        "subject": "공통수학2"
+       }
+      ],
+      "2": [
+       {
+        "period": 1,
+        "subject": "한국사2"
+       },
+       {
+        "period": 2,
+        "subject": "미술"
+       },
+       {
+        "period": 3,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 4,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 5,
+        "subject": "진로활동"
+       },
+       {
+        "period": 6,
+        "subject": "통합사회2"
+       }
+      ],
+      "3": [
+       {
+        "period": 1,
+        "subject": "한문"
+       },
+       {
+        "period": 2,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 3,
+        "subject": "한국사2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 5,
+        "subject": "미술"
+       },
+       {
+        "period": 6,
+        "subject": "통합과학2"
+       }
+      ],
+      "4": [
+       {
+        "period": 1,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 2,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 3,
+        "subject": "한문"
+       },
+       {
+        "period": 4,
+        "subject": "한국사2"
+       },
+       {
+        "period": 5,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 6,
+        "subject": "미술"
+       }
+      ],
+      "5": [
+       {
+        "period": 1,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 2,
+        "subject": "미술"
+       },
+       {
+        "period": 3,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 5,
+        "subject": "한문"
+       },
+       {
+        "period": 6,
+        "subject": "공통국어2"
+       }
+      ],
+      "6": [
+       {
+        "period": 1,
+        "subject": "한국사2"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 5,
+        "subject": "과학탐구실험2"
+       },
+       {
+        "period": 6,
+        "subject": "소프트웨어와 생활"
+       }
+      ],
+      "7": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "음악"
+       },
+       {
+        "period": 3,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 4,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 5,
+        "subject": "한국사2"
+       },
+       {
+        "period": 6,
+        "subject": "과학탐구실험2"
+       }
+      ],
+      "8": [
+       {
+        "period": 1,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 2,
+        "subject": "체육2"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 5,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 6,
+        "subject": "한국사2"
+       }
+      ],
+      "9": [
+       {
+        "period": 1,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 2,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 3,
+        "subject": "음악"
+       },
+       {
+        "period": 4,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 5,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 6,
+        "subject": "체육2"
+       }
+      ],
+      "10": [
+       {
+        "period": 1,
+        "subject": "한국사2"
+       },
+       {
+        "period": 2,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 3,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 4,
+        "subject": "체육2"
+       },
+       {
+        "period": 5,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 6,
+        "subject": "통합사회2"
+       }
+      ],
+      "11": [
+       {
+        "period": 1,
+        "subject": "음악"
+       },
+       {
+        "period": 2,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 3,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 5,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 6,
+        "subject": "공통영어2"
+       }
+      ]
+     },
+     "estimated": false,
+     "meal": {
+      "items": [
+       "(김자반*미니밥-자율) (5)",
+       "청양미트소스파스타+ (1.2.5.6.10.12.13.15.16)",
+       "맑은콩나물국+ (5.9)",
+       "랍스터치즈버터구이+ (1.2.5.6.9.13)",
+       "깍두기+ (9)",
+       "한라봉드레싱샐러드@ (1.2.5.6.11.13)",
+       "모듬피클@",
+       "랜덤에이드(설)@",
+       "루돌프케이크(당첨이벤트)@ (1.2.5.6)"
+      ],
+      "cal": "977.1 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "ymd": "20261224",
+     "label": "12/24",
+     "weekday": "목",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "통합사회2"
+      },
+      {
+       "period": 2,
+       "subject": "공통영어2"
+      },
+      {
+       "period": 3,
+       "subject": "한국사2"
+      },
+      {
+       "period": 4,
+       "subject": "공통국어2"
+      },
+      {
+       "period": 5,
+       "subject": "한문"
+      },
+      {
+       "period": 6,
+       "subject": "체육2"
+      },
+      {
+       "period": 7,
+       "subject": "통합과학2"
+      }
+     ],
+     "timetables": {
+      "1": [
+       {
+        "period": 1,
+        "subject": "한문"
+       },
+       {
+        "period": 2,
+        "subject": "한국사2"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 5,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 6,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 7,
+        "subject": "미술"
+       }
+      ],
+      "2": [
+       {
+        "period": 1,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "미술"
+       },
+       {
+        "period": 4,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 5,
+        "subject": "한국사2"
+       },
+       {
+        "period": 6,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 7,
+        "subject": "공통영어2"
+       }
+      ],
+      "3": [
+       {
+        "period": 1,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 2,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 3,
+        "subject": "한국사2"
+       },
+       {
+        "period": 4,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 5,
+        "subject": "한문"
+       },
+       {
+        "period": 6,
+        "subject": "체육2"
+       },
+       {
+        "period": 7,
+        "subject": "통합과학2"
+       }
+      ],
+      "4": [
+       {
+        "period": 1,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 2,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "미술"
+       },
+       {
+        "period": 5,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 6,
+        "subject": "한국사2"
+       },
+       {
+        "period": 7,
+        "subject": "공통국어2"
+       }
+      ],
+      "5": [
+       {
+        "period": 1,
+        "subject": "체육2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 5,
+        "subject": "한국사2"
+       },
+       {
+        "period": 6,
+        "subject": "한문"
+       },
+       {
+        "period": 7,
+        "subject": "통합과학2"
+       }
+      ],
+      "6": [
+       {
+        "period": 1,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 2,
+        "subject": "음악"
+       },
+       {
+        "period": 3,
+        "subject": "한국사2"
+       },
+       {
+        "period": 4,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 5,
+        "subject": "통합과학2"
+       },
+       {
+        "period": 6,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 7,
+        "subject": "공통영어2"
+       }
+      ],
+      "7": [
+       {
+        "period": 1,
+        "subject": "한국사2"
+       },
+       {
+        "period": 2,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 3,
+        "subject": "체육2"
+       },
+       {
+        "period": 4,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 5,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 6,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 7,
+        "subject": "음악"
+       }
+      ],
+      "8": [
+       {
+        "period": 1,
+        "subject": "음악"
+       },
+       {
+        "period": 2,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 3,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 4,
+        "subject": "과학탐구실험2"
+       },
+       {
+        "period": 5,
+        "subject": "진로활동"
+       },
+       {
+        "period": 6,
+        "subject": "통합사회2"
+       },
+       {
+        "period": 7,
+        "subject": "공통국어2"
+       }
+      ],
+      "9": [
+       {
+        "period": 1,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 2,
+        "subject": "과학탐구실험2"
+       },
+       {
+        "period": 3,
+        "subject": "한국사2"
+       },
+       {
+        "period": 4,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 5,
+        "subject": "체육2"
+       },
+       {
+        "period": 6,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 7,
+        "subject": "통합사회2"
+       }
+      ],
+      "10": [
+       {
+        "period": 1,
+        "subject": "과학탐구실험2"
+       },
+       {
+        "period": 2,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 3,
+        "subject": "소프트웨어와 생활"
+       },
+       {
+        "period": 4,
+        "subject": "음악"
+       },
+       {
+        "period": 5,
+        "subject": "한국사2"
+       },
+       {
+        "period": 6,
+        "subject": "공통영어2"
+       },
+       {
+        "period": 7,
+        "subject": "공통수학2"
+       }
+      ],
+      "11": [
+       {
+        "period": 1,
+        "subject": "공통수학2"
+       },
+       {
+        "period": 2,
+        "subject": "진로활동"
+       },
+       {
+        "period": 3,
+        "subject": "공통국어2"
+       },
+       {
+        "period": 4,
+        "subject": "체육2"
+       },
+       {
+        "period": 5,
+        "subject": "음악"
+       },
+       {
+        "period": 6,
+        "subject": "과학탐구실험2"
+       },
+       {
+        "period": 7,
+        "subject": "한국사2"
+       }
+      ]
+     },
+     "estimated": false,
+     "meal": {
+      "items": [
+       "칼슘흑미밥+",
+       "옹심이굴림만둣국@ (1.2.5.6.7.10.13.16.18)",
+       "양파초절임+ (5.6.13)",
+       "김치전*옥수수전+ (1.5.6.10)",
+       "메밀배추전@ (3.6)",
+       "석박지+ (9)",
+       "크랜베리치킨샐러드@ (1.2.5.6.12.13.15)",
+       "귤+"
+      ],
+      "cal": "727.3 Kcal",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "ymd": "20261225",
+     "label": "12/25",
+     "weekday": "금",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "성탄절"
+      },
+      {
+       "period": 2,
+       "subject": "성탄절"
+      },
+      {
+       "period": 3,
+       "subject": "성탄절"
+      },
+      {
+       "period": 4,
+       "subject": "성탄절"
+      },
+      {
+       "period": 5,
+       "subject": "성탄절"
+      },
+      {
+       "period": 6,
+       "subject": "성탄절"
+      }
+     ],
+     "timetables": {
+      "1": [
+       {
+        "period": 1,
+        "subject": "성탄절"
+       },
+       {
+        "period": 2,
+        "subject": "성탄절"
+       },
+       {
+        "period": 3,
+        "subject": "성탄절"
+       },
+       {
+        "period": 4,
+        "subject": "성탄절"
+       },
+       {
+        "period": 5,
+        "subject": "성탄절"
+       },
+       {
+        "period": 6,
+        "subject": "성탄절"
+       }
+      ],
+      "2": [
+       {
+        "period": 1,
+        "subject": "성탄절"
+       },
+       {
+        "period": 2,
+        "subject": "성탄절"
+       },
+       {
+        "period": 3,
+        "subject": "성탄절"
+       },
+       {
+        "period": 4,
+        "subject": "성탄절"
+       },
+       {
+        "period": 5,
+        "subject": "성탄절"
+       },
+       {
+        "period": 6,
+        "subject": "성탄절"
+       }
+      ],
+      "3": [
+       {
+        "period": 1,
+        "subject": "성탄절"
+       },
+       {
+        "period": 2,
+        "subject": "성탄절"
+       },
+       {
+        "period": 3,
+        "subject": "성탄절"
+       },
+       {
+        "period": 4,
+        "subject": "성탄절"
+       },
+       {
+        "period": 5,
+        "subject": "성탄절"
+       },
+       {
+        "period": 6,
+        "subject": "성탄절"
+       }
+      ],
+      "4": [
+       {
+        "period": 1,
+        "subject": "성탄절"
+       },
+       {
+        "period": 2,
+        "subject": "성탄절"
+       },
+       {
+        "period": 3,
+        "subject": "성탄절"
+       },
+       {
+        "period": 4,
+        "subject": "성탄절"
+       },
+       {
+        "period": 5,
+        "subject": "성탄절"
+       },
+       {
+        "period": 6,
+        "subject": "성탄절"
+       }
+      ],
+      "5": [
+       {
+        "period": 1,
+        "subject": "성탄절"
+       },
+       {
+        "period": 2,
+        "subject": "성탄절"
+       },
+       {
+        "period": 3,
+        "subject": "성탄절"
+       },
+       {
+        "period": 4,
+        "subject": "성탄절"
+       },
+       {
+        "period": 5,
+        "subject": "성탄절"
+       },
+       {
+        "period": 6,
+        "subject": "성탄절"
+       }
+      ],
+      "6": [
+       {
+        "period": 1,
+        "subject": "성탄절"
+       },
+       {
+        "period": 2,
+        "subject": "성탄절"
+       },
+       {
+        "period": 3,
+        "subject": "성탄절"
+       },
+       {
+        "period": 4,
+        "subject": "성탄절"
+       },
+       {
+        "period": 5,
+        "subject": "성탄절"
+       },
+       {
+        "period": 6,
+        "subject": "성탄절"
+       }
+      ],
+      "7": [
+       {
+        "period": 1,
+        "subject": "성탄절"
+       },
+       {
+        "period": 2,
+        "subject": "성탄절"
+       },
+       {
+        "period": 3,
+        "subject": "성탄절"
+       },
+       {
+        "period": 4,
+        "subject": "성탄절"
+       },
+       {
+        "period": 5,
+        "subject": "성탄절"
+       },
+       {
+        "period": 6,
+        "subject": "성탄절"
+       }
+      ],
+      "8": [
+       {
+        "period": 1,
+        "subject": "성탄절"
+       },
+       {
+        "period": 2,
+        "subject": "성탄절"
+       },
+       {
+        "period": 3,
+        "subject": "성탄절"
+       },
+       {
+        "period": 4,
+        "subject": "성탄절"
+       },
+       {
+        "period": 5,
+        "subject": "성탄절"
+       },
+       {
+        "period": 6,
+        "subject": "성탄절"
+       }
+      ],
+      "9": [
+       {
+        "period": 1,
+        "subject": "성탄절"
+       },
+       {
+        "period": 2,
+        "subject": "성탄절"
+       },
+       {
+        "period": 3,
+        "subject": "성탄절"
+       },
+       {
+        "period": 4,
+        "subject": "성탄절"
+       },
+       {
+        "period": 5,
+        "subject": "성탄절"
+       },
+       {
+        "period": 6,
+        "subject": "성탄절"
+       }
+      ],
+      "10": [
+       {
+        "period": 1,
+        "subject": "성탄절"
+       },
+       {
+        "period": 2,
+        "subject": "성탄절"
+       },
+       {
+        "period": 3,
+        "subject": "성탄절"
+       },
+       {
+        "period": 4,
+        "subject": "성탄절"
+       },
+       {
+        "period": 5,
+        "subject": "성탄절"
+       },
+       {
+        "period": 6,
+        "subject": "성탄절"
+       }
+      ],
+      "11": [
+       {
+        "period": 1,
+        "subject": "성탄절"
+       },
+       {
+        "period": 2,
+        "subject": "성탄절"
+       },
+       {
+        "period": 3,
+        "subject": "성탄절"
+       },
+       {
+        "period": 4,
+        "subject": "성탄절"
+       },
+       {
+        "period": 5,
+        "subject": "성탄절"
+       },
+       {
+        "period": 6,
+        "subject": "성탄절"
        }
       ]
      },
