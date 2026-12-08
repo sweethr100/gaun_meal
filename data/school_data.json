@@ -15,8 +15,8 @@
   "11"
  ],
  "default_class": "3",
- "generated_at": "2026-12-07T19:51:38+09:00",
- "today": "2026-12-07",
+ "generated_at": "2026-12-08T21:42:21+09:00",
+ "today": "2026-12-08",
  "current_week": "2026-12-07",
  "week_starts": [
   "2026-10-19",
@@ -30,7 +30,7 @@
   "2026-12-14",
   "2026-12-21"
  ],
- "photo_days": 33,
+ "photo_days": 34,
  "weeks": {
   "2026-10-19": {
    "week_start": "2026-10-19",
@@ -3569,7 +3569,7 @@
        "느린식혜@ (1.5.6)",
        "과일찹쌀떡@ (1.2.5.6)"
       ],
-      "cal": "571.0 Kcal",
+      "cal": "750.9 Kcal",
       "photo": "data/photos/2026-12-07.jpg",
       "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_3186d6d8-799d-422b-b4f0-4e22d5c891b41796621136338.jpg"
      }
@@ -3952,9 +3952,9 @@
        "깍두기+ (9)",
        "연시1/2+"
       ],
-      "cal": "619.8 Kcal",
-      "photo": null,
-      "photo_source": null
+      "cal": "719.7 Kcal",
+      "photo": "data/photos/2026-12-08.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_41255e66-879a-488c-be89-526b23eda4d11796699768490.jpg"
      }
     },
     {
@@ -4287,7 +4287,7 @@
        "배추겉절이+ (9)",
        "음료(카프리썬) (13)"
       ],
-      "cal": "523.5 Kcal",
+      "cal": "612.6 Kcal",
       "photo": null,
       "photo_source": null
      }
@@ -4670,7 +4670,7 @@
        "석박지+ (9)",
        "포도믹스@"
       ],
-      "cal": "553.9 Kcal",
+      "cal": "883.4 Kcal",
       "photo": null,
       "photo_source": null
      }
@@ -5005,7 +5005,7 @@
        "배추김치+ (9)",
        "음료(올바른)@ (2)"
       ],
-      "cal": "418.3 Kcal",
+      "cal": "531.1 Kcal",
       "photo": null,
       "photo_source": null
      }
@@ -5250,7 +5250,7 @@
        "배추김치+ (9)",
        "오렌지(40)+"
       ],
-      "cal": "429.9 Kcal",
+      "cal": "430.5 Kcal",
       "photo": null,
       "photo_source": null
      }
@@ -5967,7 +5967,7 @@
        "배추김치+ (9)",
        "저당요거트아이스(선택1)@ (1.2.5)"
       ],
-      "cal": "804.2 Kcal",
+      "cal": "523.1 Kcal",
       "photo": null,
       "photo_source": null
      }
