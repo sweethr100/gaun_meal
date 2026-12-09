@@ -15,8 +15,8 @@
   "11"
  ],
  "default_class": "3",
- "generated_at": "2026-12-08T21:42:21+09:00",
- "today": "2026-12-08",
+ "generated_at": "2026-12-09T23:03:25+09:00",
+ "today": "2026-12-09",
  "current_week": "2026-12-07",
  "week_starts": [
   "2026-10-19",
@@ -30,7 +30,7 @@
   "2026-12-14",
   "2026-12-21"
  ],
- "photo_days": 34,
+ "photo_days": 35,
  "weeks": {
   "2026-10-19": {
    "week_start": "2026-10-19",
@@ -4288,8 +4288,8 @@
        "음료(카프리썬) (13)"
       ],
       "cal": "612.6 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-12-09.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_d35dff4c-d717-4f06-880d-9c98a80925131796795953153.jpg"
      }
     },
     {
