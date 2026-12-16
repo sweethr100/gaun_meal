@@ -15,7 +15,7 @@
   "11"
  ],
  "default_class": "3",
- "generated_at": "2026-12-16T06:03:55+09:00",
+ "generated_at": "2026-12-16T22:04:14+09:00",
  "today": "2026-12-16",
  "current_week": "2026-12-14",
  "week_starts": [
@@ -31,7 +31,7 @@
   "2026-12-21",
   "2026-12-28"
  ],
- "photo_days": 39,
+ "photo_days": 40,
  "weeks": {
   "2026-10-19": {
    "week_start": "2026-10-19",
@@ -5730,8 +5730,8 @@
        "요구르트(하이)+ (2)"
       ],
       "cal": "396.6 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-12-16.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_7a4ca723-d75a-4add-9c57-191b060d6a361797399885021.jpg"
      }
     },
     {
