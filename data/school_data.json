@@ -15,8 +15,8 @@
   "11"
  ],
  "default_class": "3",
- "generated_at": "2026-12-23T17:10:29+09:00",
- "today": "2026-12-23",
+ "generated_at": "2026-12-24T00:55:56+09:00",
+ "today": "2026-12-24",
  "current_week": "2026-12-21",
  "week_starts": [
   "2026-10-19",
@@ -32,7 +32,7 @@
   "2026-12-28",
   "2027-01-04"
  ],
- "photo_days": 43,
+ "photo_days": 44,
  "weeks": {
   "2026-10-19": {
    "week_start": "2026-10-19",
@@ -6586,18 +6586,6 @@
        {
         "period": 4,
         "subject": "공통수학2"
-       },
-       {
-        "period": 5,
-        "subject": "한국사2"
-       },
-       {
-        "period": 6,
-        "subject": "통합사회2"
-       },
-       {
-        "period": 7,
-        "subject": "과학탐구실험2"
        }
       ],
       "2": [
@@ -7035,8 +7023,8 @@
        "루돌프케이크(당첨이벤트)@ (1.2.5.6)"
       ],
       "cal": "961.5 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-12-23.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_0759c658-a604-43b9-97b6-9d3ac71311221798014417499.jpg"
      }
     },
     {
@@ -9573,11 +9561,7 @@
        },
        {
         "period": 5,
-        "subject": "공통수학2"
-       },
-       {
-        "period": 6,
-        "subject": "공통국어2"
+        "subject": "자율·자치활동"
        }
       ],
       "2": [
@@ -9816,36 +9800,7 @@
      "weekday": "화",
      "timetable": [],
      "timetables": {
-      "1": [
-       {
-        "period": 1,
-        "subject": "공통국어2"
-       },
-       {
-        "period": 2,
-        "subject": "한문"
-       },
-       {
-        "period": 3,
-        "subject": "체육2"
-       },
-       {
-        "period": 4,
-        "subject": "공통수학2"
-       },
-       {
-        "period": 5,
-        "subject": "한국사2"
-       },
-       {
-        "period": 6,
-        "subject": "통합사회2"
-       },
-       {
-        "period": 7,
-        "subject": "과학탐구실험2"
-       }
-      ],
+      "1": [],
       "2": [],
       "3": [],
       "4": [],
@@ -9880,27 +9835,7 @@
       "1": [
        {
         "period": 1,
-        "subject": "겨울방학"
-       },
-       {
-        "period": 2,
-        "subject": "겨울방학"
-       },
-       {
-        "period": 3,
-        "subject": "겨울방학"
-       },
-       {
-        "period": 4,
-        "subject": "겨울방학"
-       },
-       {
-        "period": 5,
-        "subject": "겨울방학"
-       },
-       {
-        "period": 6,
-        "subject": "겨울방학"
+        "subject": "자율·자치활동"
        }
       ],
       "2": [
