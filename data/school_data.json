@@ -15,7 +15,7 @@
   "11"
  ],
  "default_class": "3",
- "generated_at": "2026-12-24T00:55:56+09:00",
+ "generated_at": "2026-12-24T17:08:19+09:00",
  "today": "2026-12-24",
  "current_week": "2026-12-21",
  "week_starts": [
@@ -32,7 +32,7 @@
   "2026-12-28",
   "2027-01-04"
  ],
- "photo_days": 44,
+ "photo_days": 45,
  "weeks": {
   "2026-10-19": {
    "week_start": "2026-10-19",
@@ -7407,8 +7407,8 @@
        "귤+"
       ],
       "cal": "594.9 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-12-24.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_669ed5fa-9c0a-4b6d-b430-9f6001d56cd01798098126200.jpg"
      }
     },
     {
