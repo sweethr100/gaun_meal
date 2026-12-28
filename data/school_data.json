@@ -15,9 +15,9 @@
   "11"
  ],
  "default_class": "3",
- "generated_at": "2026-12-26T00:54:37+09:00",
- "today": "2026-12-26",
- "current_week": "2026-12-21",
+ "generated_at": "2026-12-28T18:10:37+09:00",
+ "today": "2026-12-28",
+ "current_week": "2026-12-28",
  "week_starts": [
   "2026-10-19",
   "2026-10-26",
@@ -30,9 +30,10 @@
   "2026-12-14",
   "2026-12-21",
   "2026-12-28",
-  "2027-01-04"
+  "2027-01-04",
+  "2027-01-11"
  ],
- "photo_days": 45,
+ "photo_days": 46,
  "weeks": {
   "2026-10-19": {
    "week_start": "2026-10-19",
@@ -8076,8 +8077,8 @@
        "전주초코파이+ (1.2.5.6)"
       ],
       "cal": "599.4 Kcal",
-      "photo": null,
-      "photo_source": null
+      "photo": "data/photos/2026-12-28.jpg",
+      "photo_source": "https://gaun-h.goegn.kr/upload/common/fm/images/gaun-h/img_a6224266-3480-4eb2-8e8e-6a24de931b3d1798433563540.jpg"
      }
     },
     {
@@ -10286,6 +10287,1743 @@
      "date": "2027-01-08",
      "ymd": "20270108",
      "label": "1/8",
+     "weekday": "금",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 2,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 3,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 4,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 5,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 6,
+       "subject": "겨울방학"
+      }
+     ],
+     "timetables": {
+      "1": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "2": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "3": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "4": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "5": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "6": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "7": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "8": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "9": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "10": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "11": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ]
+     },
+     "estimated": false,
+     "meal": {
+      "items": [],
+      "cal": "",
+      "photo": null,
+      "photo_source": null
+     }
+    }
+   ]
+  },
+  "2027-01-11": {
+   "week_start": "2027-01-11",
+   "week_end": "2027-01-15",
+   "days": [
+    {
+     "date": "2027-01-11",
+     "ymd": "20270111",
+     "label": "1/11",
+     "weekday": "월",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 2,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 3,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 4,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 5,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 6,
+       "subject": "겨울방학"
+      }
+     ],
+     "timetables": {
+      "1": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "2": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "3": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "4": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "5": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "6": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "7": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "8": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "9": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "10": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "11": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ]
+     },
+     "estimated": false,
+     "meal": {
+      "items": [],
+      "cal": "",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2027-01-12",
+     "ymd": "20270112",
+     "label": "1/12",
+     "weekday": "화",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 2,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 3,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 4,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 5,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 6,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 7,
+       "subject": "겨울방학"
+      }
+     ],
+     "timetables": {
+      "1": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 7,
+        "subject": "겨울방학"
+       }
+      ],
+      "2": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 7,
+        "subject": "겨울방학"
+       }
+      ],
+      "3": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 7,
+        "subject": "겨울방학"
+       }
+      ],
+      "4": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 7,
+        "subject": "겨울방학"
+       }
+      ],
+      "5": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 7,
+        "subject": "겨울방학"
+       }
+      ],
+      "6": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 7,
+        "subject": "겨울방학"
+       }
+      ],
+      "7": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 7,
+        "subject": "겨울방학"
+       }
+      ],
+      "8": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 7,
+        "subject": "겨울방학"
+       }
+      ],
+      "9": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 7,
+        "subject": "겨울방학"
+       }
+      ],
+      "10": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 7,
+        "subject": "겨울방학"
+       }
+      ],
+      "11": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 7,
+        "subject": "겨울방학"
+       }
+      ]
+     },
+     "estimated": false,
+     "meal": {
+      "items": [],
+      "cal": "",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2027-01-13",
+     "ymd": "20270113",
+     "label": "1/13",
+     "weekday": "수",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 2,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 3,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 4,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 5,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 6,
+       "subject": "겨울방학"
+      }
+     ],
+     "timetables": {
+      "1": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "2": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "3": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "4": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "5": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "6": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "7": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "8": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "9": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "10": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ],
+      "11": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       }
+      ]
+     },
+     "estimated": false,
+     "meal": {
+      "items": [],
+      "cal": "",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2027-01-14",
+     "ymd": "20270114",
+     "label": "1/14",
+     "weekday": "목",
+     "timetable": [
+      {
+       "period": 1,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 2,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 3,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 4,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 5,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 6,
+       "subject": "겨울방학"
+      },
+      {
+       "period": 7,
+       "subject": "겨울방학"
+      }
+     ],
+     "timetables": {
+      "1": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 7,
+        "subject": "겨울방학"
+       }
+      ],
+      "2": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 7,
+        "subject": "겨울방학"
+       }
+      ],
+      "3": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 7,
+        "subject": "겨울방학"
+       }
+      ],
+      "4": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 7,
+        "subject": "겨울방학"
+       }
+      ],
+      "5": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 7,
+        "subject": "겨울방학"
+       }
+      ],
+      "6": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 7,
+        "subject": "겨울방학"
+       }
+      ],
+      "7": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 7,
+        "subject": "겨울방학"
+       }
+      ],
+      "8": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 7,
+        "subject": "겨울방학"
+       }
+      ],
+      "9": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 7,
+        "subject": "겨울방학"
+       }
+      ],
+      "10": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 7,
+        "subject": "겨울방학"
+       }
+      ],
+      "11": [
+       {
+        "period": 1,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 2,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 3,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 4,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 5,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 6,
+        "subject": "겨울방학"
+       },
+       {
+        "period": 7,
+        "subject": "겨울방학"
+       }
+      ]
+     },
+     "estimated": false,
+     "meal": {
+      "items": [],
+      "cal": "",
+      "photo": null,
+      "photo_source": null
+     }
+    },
+    {
+     "date": "2027-01-15",
+     "ymd": "20270115",
+     "label": "1/15",
      "weekday": "금",
      "timetable": [
       {
