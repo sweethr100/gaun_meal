@@ -334,11 +334,31 @@ def save_photo(rel_path: str, dest: str) -> bool:
 
 
 # ---------------------------------------------------------------- 주 단위 조립
-def build_week(monday: date, photo_cache: dict[str, str]) -> dict:
+def resolve_meal(iso: str, new_meal: dict, prev_meal: dict | None) -> dict:
+    """새 급식 값이 비어 있으면(NEIS 장애·일시 누락) 기존 급식 메뉴·칼로리를 유지한다."""
+    items = [x for x in (new_meal.get("items") or []) if str(x).strip()]
+    cal = (new_meal.get("cal") or "").strip()
+    prev_meal = prev_meal or {}
+    prev_items = prev_meal.get("items") or []
+    prev_cal = (prev_meal.get("cal") or "").strip()
+    if not items and prev_items:
+        print(f"  ! {iso} 급식 빈 응답 — 기존 메뉴 {len(prev_items)}개 유지", file=sys.stderr)
+        return {"items": list(prev_items), "cal": prev_cal or cal}
+    if items and not cal and prev_cal:
+        cal = prev_cal
+    return {"items": items, "cal": cal}
+
+
+def build_week(
+    monday: date, photo_cache: dict[str, str], prev_week: dict | None = None
+) -> dict:
     friday = monday + timedelta(days=4)
     timetable = fetch_timetable(monday)
     meals = fetch_meals(monday)
     week_has_timetable = any(timetable.values())
+    prev_days = {
+        d.get("date"): d for d in (prev_week or {}).get("days", []) if isinstance(d, dict)
+    }
 
     days = []
     for i in range(5):
@@ -359,6 +379,8 @@ def build_week(monday: date, photo_cache: dict[str, str]) -> dict:
             estimated = True
 
         meal = meals.get(ymd) or {"items": [], "cal": ""}
+        prev_meal = (prev_days.get(iso) or {}).get("meal")
+        meal = resolve_meal(iso, meal, prev_meal if isinstance(prev_meal, dict) else None)
         photo_rel = None
         src = photo_cache.get(ymd)
         if src:
@@ -477,7 +499,7 @@ def main() -> int:
         if offset < 0 and key in prev_weeks and not args.force:
             continue  # 지난 주는 다시 부르지 않는다
         print(f"- {key} 주 수집")
-        weeks[key] = build_week(m, photo_cache)
+        weeks[key] = build_week(m, photo_cache, prev_weeks.get(key))
         time.sleep(0.2)
 
     ordered = {k: weeks[k] for k in sorted(weeks)}
